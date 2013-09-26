@@ -4,7 +4,7 @@ Here you can find a list of all of the biomes in Biomes O' Plenty, including ove
 
 **Overworld Biomes:**
 
-* Alps
+* [Alps](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Alps)
 
 * Arctic
 
