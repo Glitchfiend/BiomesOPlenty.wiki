@@ -132,6 +132,10 @@ Here you can find a list of all of the biomes in Biomes O' Plenty, including ove
 
 * Sludgepit
 
+* Snowy Coniferous Forest
+
+* Snowy Dead Forest
+
 * Spruce Woods
 
 * Steppe
@@ -195,3 +199,33 @@ Here you can find a list of all of the biomes in Biomes O' Plenty, including ove
 * Gravel Beach
 
 * Overgrown Beach
+
+***
+
+**Sub Biomes:**
+
+* Alps Mountainside
+
+* Alps Forest
+
+* Canyon Ravine
+
+* Forested Field
+
+* Meadow Forest
+
+* Thick Ominous Woods
+
+* Pasture Meadow
+
+* Thinned Pasture
+
+* Savanna Plateau
+
+* Seasonal Spruce Forest
+
+* Thick Shrubland
+
+* Thinned Timber
+
+* Tropics Mountain
