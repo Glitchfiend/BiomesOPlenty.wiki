@@ -1,187 +1,197 @@
 Here you can find a list of all of the biomes in Biomes O' Plenty, including overworld, nether, ocean, and technical biomes.
 
+***
+
 **Overworld Biomes:**
 
-Alps
+* Alps
 
-Arctic
+* Arctic
 
-Autumn Hills
+* Autumn Hills
 
-Badlands
+* Badlands
 
-Bamboo Forest
+* Bamboo Forest
 
-Bayou
+* Bayou
 
-Birch Forest
+* Birch Forest
 
-Bog
+* Bog
 
-Boreal Forest
+* Boreal Forest
 
-Brushland
+* Brushland
 
-Canyon
+* Canyon
 
-Chaparral
+* Chaparral
 
-Cherry Blossom Grove
+* Cherry Blossom Grove
 
-Coniferous Forest
+* Coniferous Forest
 
-Crag
+* Crag
 
-Dead Forest
+* Dead Forest
 
-Dead Swamp
+* Dead Swamp
 
-Deadlands
+* Deadlands
 
-Deciduous Forest
+* Deciduous Forest
 
-Dunes
+* Dunes
 
-Fen
+* Fen
 
-Field
+* Field
 
-Frost Forest
+* Frost Forest
 
-Fungi Forest
+* Fungi Forest
 
-Garden
+* Garden
 
-Glacier
+* Glacier
 
-Grassland
+* Grassland
 
-Grove
+* Grove
 
-Heathland
+* Heathland
 
-Highland
+* Highland
 
-Hot Springs
+* Hot Springs
 
-Icy Hills
+* Icy Hills
 
-Jade Cliffs
+* Jade Cliffs
 
-Lavender Fields
+* Lavender Fields
 
-Lush Desert
+* Lush Desert
 
-Lush Swamp
+* Lush Swamp
 
-Mangrove
+* Mangrove
 
-Maple Woods
+* Maple Woods
 
-Marsh
+* Marsh
 
-Meadow
+* Meadow
 
-Mesa
+* Mesa
 
-Moor
+* Moor
 
-Mountain
+* Mountain
 
-Mystic Grove
+* Mystic Grove
 
-Oasis
+* Oasis
 
-Ominous Woods
+* Ominous Woods
 
-Orchard
+* Orchard
 
-Origin Valley
+* Origin Valley
 
-Outback
+* Outback
 
-Overgrown Greens
+* Overgrown Greens
 
-Pasture
+* Pasture
 
-Polar
+* Polar
 
-Prairie
+* Prairie
 
-Quagmire
+* Quagmire
 
-Rainforest
+* Rainforest
 
-Redwood Forest
+* Redwood Forest
 
-Sacred Springs
+* Sacred Springs
 
-Savanna
+* Savanna
 
-Scrubland
+* Scrubland
 
-Seasonal Forest
+* Seasonal Forest
 
-Shield
+* Shield
 
-Shrubland
+* Shrubland
 
-Silkglades
+* Silkglades
 
-Sludgepit
+* Sludgepit
 
-Spruce Woods
+* Spruce Woods
 
-Steppe
+* Steppe
 
-Temperate Rainforest
+* Temperate Rainforest
 
-Thicket
+* Thicket
 
-Timber
+* Timber
 
-Tropical Rainforest
+* Tropical Rainforest
 
-Tropics
+* Tropics
 
-Tundra
+* Tundra
 
-Volcano
+* Volcano
 
-Wasteland
+* Wasteland
 
-Wetland
+* Wetland
 
-Woodland
+* Woodland
 
 ***
 
 **Ocean Biomes:**
 
-Coral Reef
+* Coral Reef
 
-Kelp Forest
+* Kelp Forest
 
-Oceanic Abyss
+* Oceanic Abyss
 
 ***
 
 **Nether Biomes:**
 
-Boneyard
+* Boneyard
 
-Corrupted Sands
+* Corrupted Sands
 
-Phantasmagoric Inferno
+* Phantasmagoric Inferno
 
-Undergarden
+* Undergarden
 
 ***
 
 **Promised Land Biomes:**
 
-Blessed Bog
+* Blessed Bog
 
-Majestic Meadows
+* Majestic Meadows
 
-Wonderous Woods
+* Wonderous Woods
+
+***
+
+**Beach Biomes:**
+
+* Gravel Beach
+
+* Overgrown Beach
