@@ -3,97 +3,185 @@ Here you can find a list of all of the biomes in Biomes O' Plenty, including ove
 **Overworld Biomes:**
 
 Alps
+
 Arctic
+
 Autumn Hills
+
 Badlands
+
 Bamboo Forest
+
 Bayou
+
 Birch Forest
+
 Bog
+
 Boreal Forest
+
 Brushland
+
 Canyon
+
 Chaparral
+
 Cherry Blossom Grove
+
 Coniferous Forest
+
 Crag
+
 Dead Forest
+
 Dead Swamp
+
 Deadlands
+
 Deciduous Forest
+
 Dunes
+
 Fen
+
 Field
+
 Frost Forest
+
 Fungi Forest
+
 Garden
+
 Glacier
+
 Grassland
+
 Grove
+
 Heathland
-High Land
+
+Highland
+
 Hot Springs
+
 Icy Hills
+
 Jade Cliffs
+
 Lavender Fields
+
 Lush Desert
+
 Lush Swamp
+
 Mangrove
+
 Maple Woods
+
 Marsh
+
 Meadow
+
 Mesa
+
 Moor
+
 Mountain
+
 Mystic Grove
+
 Oasis
+
 Ominous Woods
+
 Orchard
+
 Origin Valley
+
 Outback
+
 Overgrown Greens
+
 Pasture
+
 Polar
+
 Prairie
+
 Quagmire
+
 Rainforest
+
 Redwood Forest
+
 Sacred Springs
+
 Savanna
+
 Scrubland
+
 Seasonal Forest
+
 Shield
+
 Shrubland
+
 Silkglades
+
 Sludgepit
+
 Spruce Woods
+
 Steppe
+
 Temperate Rainforest
+
 Thicket
+
 Timber
+
 Tropical Rainforest
+
 Tropics
+
 Tundra
+
 Volcano
+
 Wasteland
+
 Wetland
+
 Woodland
 
-Ocean Biomes:
+***
+
+**Ocean Biomes:**
 
 Coral Reef
+
 Kelp Forest
+
 Oceanic Abyss
 
-Nether Biomes:
+***
+
+**Nether Biomes:**
 
 Boneyard
+
 Corrupted Sands
+
 Phantasmagoric Inferno
+
 Undergarden
 
-Promised Land Biomes:
+***
+
+**Promised Land Biomes:**
 
 Blessed Bog
+
 Majestic Meadows
+
 Wonderous Woods
