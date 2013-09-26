@@ -9,3 +9,5 @@ The Alps biome consists of tall, snowy mountains, and sections of spruce forests
 * Foliage: N/A
 
 * Trees: Spruce
+
+* Gems: Tanzanite
