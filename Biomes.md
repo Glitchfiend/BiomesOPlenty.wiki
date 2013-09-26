@@ -1,4 +1,4 @@
-Here you can find a list of all of the biomes in Biomes O' Plenty, including overworld, Nether, ocean, Promised Land and technical biomes.
+Here you can find a list of all of the biomes in Biomes O' Plenty, including overworld, ocean, Nether, Promised Land and technical biomes.
 
 ***
 
