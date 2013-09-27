@@ -6,9 +6,9 @@ Here you can find a list of all of the biomes in Biomes O' Plenty, including ove
 
 * [Alps](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Alps)
 
-* Arctic
+* [Arctic](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Arctic)
 
-* Autumn Hills
+* [Autumn Hills](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Autumn-Hills)
 
 * Badlands
 
