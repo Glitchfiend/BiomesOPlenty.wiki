@@ -2,6 +2,8 @@
 
 The Alps biome consists of tall, snowy mountains, and sections of spruce forests.
 
+***
+
 * Flowers: N/A
 
 * Plants: N/A
