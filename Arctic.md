@@ -12,4 +12,4 @@ The Arctic biome is a desolate, snowy biome, with lots of frozen lakes and ponds
 
 * **Trees:** _N/A_
 
-* Gems: Tanzanite
+* **Gems:** Tanzanite
