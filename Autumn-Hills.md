@@ -4,12 +4,12 @@ The Autumn Hills biome is a hilly, seasonal biome with lots of foliage.
 
 ***
 
-* Flowers: Wildflowers
+* **Flowers:** Wildflowers
 
-* Plants: Pumpkins, Thorns
+* **Plants:** Pumpkins, Thorns
 
-* Foliage: Tall Grass, Wheat Grass, Dry Grass, Bushes, Berry Bushes, Sprouts, Shrubs
+* **Foliage:** Tall Grass, Wheat Grass, Dry Grass, Bushes, Berry Bushes, Sprouts, Shrubs
 
-* Trees: Oak, Fir, Dead, Persimmon
+* **Trees:** Oak, Fir, Dead, Persimmon
 
-* Gems: Emerald
+* **Gems:** Emerald
