@@ -8,15 +8,9 @@ Here you can find a list of all of the biomes in Biomes O' Plenty, including ove
 
 * [Arctic](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Arctic)
 
-* [Autumn Hills](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Autumn-Hills)
-
-* Badlands
-
 * Bamboo Forest
 
 * Bayou
-
-* Birch Forest
 
 * Bog
 
@@ -37,8 +31,6 @@ Here you can find a list of all of the biomes in Biomes O' Plenty, including ove
 * Dead Forest
 
 * Dead Swamp
-
-* Deadlands
 
 * Deciduous Forest
 
@@ -66,8 +58,6 @@ Here you can find a list of all of the biomes in Biomes O' Plenty, including ove
 
 * Hot Springs
 
-* Icy Hills
-
 * Jade Cliffs
 
 * Lavender Fields
@@ -83,8 +73,6 @@ Here you can find a list of all of the biomes in Biomes O' Plenty, including ove
 * Marsh
 
 * Meadow
-
-* Mesa
 
 * Moor
 
@@ -117,8 +105,6 @@ Here you can find a list of all of the biomes in Biomes O' Plenty, including ove
 * Redwood Forest
 
 * Sacred Springs
-
-* Savanna
 
 * Scrubland
 
@@ -167,8 +153,6 @@ Here you can find a list of all of the biomes in Biomes O' Plenty, including ove
 * Coral Reef
 
 * Kelp Forest
-
-* Oceanic Abyss
 
 ***
 
