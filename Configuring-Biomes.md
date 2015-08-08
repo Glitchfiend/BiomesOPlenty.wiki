@@ -8,3 +8,30 @@ The immediate reaction for many will be to go to the config/biomesoplenty/ direc
 
 As we modify biomes with each update, we may change the values associated with some of the generators. For example, we may choose to change the amount of trees in a biome. However, the user may have only changed the ground material, and therefore would still expect all other features to use their default settings. If the biome configuration files were pre-generated, these settings would remain the same from the old version of the mod until the file is deleted and regenerated. In addition, each config file is cluttered with masses of options when in fact only a single property has been changed.
 
+To create a config file, you must first create the _**biomes**_ directory inside _/config/biomesoplenty/_. This directory will contain all of the config files for each biome you've modified. Biomes O' Plenty will search through this directory when the game starts and automatically apply any settings that have been specified. Biome files should be named with their corresponding in game name in lowercase, with underscores (_) instead of spaces. Biome config files must also use the .json extension. For example, a config file for the 'Origin Valley' will be named origin_valley.json.
+
+From here, i'll how we'll be using json. This explanation is by no means technical, nor is it exhaustive or completely accurate. Instead, it is simply intended to provide a basis to work from with a degree of logic.
+
+Add opening and closing curly braces to the config file you just created as follows:
+
+    {
+    
+    }
+
+These braces will 'group' together all of the properties you set. In this case, it can be interpreted as 'all of the properties between these two curly braces related to the biome X'. Properties can be set as follows (including quotation marks):
+
+    {
+      "propertyName": "value"
+    }
+
+In the above, _**propertyName**_ will be replaced with the name of the property that is being set, **_value_** will be replaced with the value it is being set to. Values can be of many types, they can be text, numbers, numbers and text, groups or lists. The syntax for each of these varies based on the type, each of which will be outlined in the next section. Please note that you do not need to remember any of the propertyNames, the valid propertyNames along with the type of values they will accept will be outlined both in this guide and throughout the wiki.
+
+Before moving on, it is important to note a small quirk in the json syntax. A comma must be placed following all property values in a group except for the very last property value, for example:
+
+    {
+      "propertyName1": "value1",
+      "propertyName2": "value2",
+      "propertyName3": "value3"
+    }
+
+## Value Types
