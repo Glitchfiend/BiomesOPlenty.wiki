@@ -74,4 +74,12 @@ The most common group which will be used represents a block state. Block states 
       },
     }
 
-Note that the property names "block" and "properties" are required to be a valid block state. In almost all cases, specific property names are needed to change aspects of a biome. Valid property names depend on the group in which they are to be defined. For example, it would make no sense for a "skyColor" property to be set on a "treeGenerator" group. Again, this guide and other parts of the wiki will list the valid property names based on the group they correspond to.
+Note that the property names "block" and "properties" are required to be a valid block state. In almost all cases, specific property names are needed to change aspects of a biome. Valid property names depend on the group in which they are to be defined. For example, it would make no sense for a "skyColour" property to be set on a "treeGenerator" group. Again, this guide and other parts of the wiki will list the valid property names based on the group they correspond to.
+
+### Lists
+
+
+
+## Biome Properties
+All biomes have a generic set of properties which can be configured. The names of these properties are listed as follows:
+
