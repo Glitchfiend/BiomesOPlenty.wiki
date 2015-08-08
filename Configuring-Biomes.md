@@ -1,1 +1,6 @@
-Placeholder text
+## A Short History
+A long sought after feature in the mod has been configuring all aspects of world generation. From the amount of wasp hives to the colour of the sky, seemingly everything needed a config option. In the past these requests were turned down for one reason - it's impractical to manually create options for everything in the mod. Whilst preparing for the lengthy 1.8 rewrite, it became apparent that this was something that needed to be addressed. We needed to achieve a balance between providing users with the fine tuning they desired, whilst keeping the work required to add new features to a minimum. The solution we landed upon is the one in place today, utilizing json files which tweak properties we provide in each generator. We are pretty happy with how it has turned out, and hope those who were reluctant to use Biomes O' Plenty in the past as a result of the lack of configurability will find it more than enough to meet their needs.
+
+## Getting Started
+Before we begin, please note that this guide is intended for advanced users who are experienced with Forge, conforming to specific syntax and understanding the context surrounding certain options (i.e. when certain options can and cannot be used). This may seem like a given, but there will be some who wish to simply change a certain setting without recognising the logic behind what they need to do, and consequently complain when their setup doesn't work. That said, I will do my best to keep things relatively simple.
+
