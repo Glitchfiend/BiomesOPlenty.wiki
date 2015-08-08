@@ -35,3 +35,41 @@ Before moving on, it is important to note a small quirk in the json syntax. A co
     }
 
 ## Value Types
+The following will provide a list of the common types which will be encountered whilst configuring biomes and their corresponding generators.
+
+### Numbers
+When setting the value of a property to a number, the value should not be surrounded in quotes. For example:
+
+    {
+      "propertyName1": 1,
+      "propertyName2": 0.25
+    }
+
+### Text and Numbers and Text
+When setting the value of a property to text or text and numbers, the value must be placed in quotation marks as follows:
+
+    {
+      "propertyName": "value"
+    }
+
+### Groups
+A group will contain other properties (and their values) or groups and can be created as follows:
+
+    {
+      "propertyName": {
+        "someProperty": "someValue"
+      }
+    }
+
+The most common group which will be used represents a block state. Block states can be used for blocks from Minecraft itself or for Biomes O' Plenty blocks, for example:
+
+    {
+      "propertyName1": {
+        "block": "minecraft:snow",
+        "properties": {}
+      },
+      "propertyName2": {
+        "block": "biomesoplenty:mud",
+        "properties": {}
+      },
+    }
