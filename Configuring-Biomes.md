@@ -10,7 +10,7 @@ As we modify biomes with each update, we may change the values associated with s
 
 To create a config file, you must first create the _**biomes**_ directory inside _/config/biomesoplenty/_. This directory will contain all of the config files for each biome you've modified. Biomes O' Plenty will search through this directory when the game starts and automatically apply any settings that have been specified. Biome files should be named with their corresponding in game name in lowercase, with underscores (_) instead of spaces. Biome config files must also use the .json extension. For example, a config file for the 'Origin Valley' will be named origin_valley.json.
 
-From here, i'll how we'll be using json. This explanation is by no means technical, nor is it exhaustive or completely accurate. Instead, it is simply intended to provide a basis to work from with a degree of logic.
+From here, i'll explain how we'll be using json. This explanation is by no means technical, nor is it exhaustive or completely accurate. Instead, it is simply intended to provide a basis to work from with a degree of logic.
 
 Add opening and closing curly braces to the config file you just created as follows:
 
