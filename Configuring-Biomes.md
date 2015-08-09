@@ -89,4 +89,9 @@ Lists act as a single property with multiple values. These values do not require
 
 
 ## Biome Properties
-All biomes have a generic set of properties which can be configured. The names of these properties are listed as follows:
+All biomes have a generic set of properties which can be configured. Specific property names must be used in order to modify these properties. Below is a list of these names, along with their accepted value type and a brief description of what they do.
+
+
+
+
+
