@@ -24,7 +24,7 @@ These braces will 'group' together all of the properties you set. In this case, 
       "propertyName": "value"
     }
 
-In the above, _**propertyName**_ will be replaced with the name of the property that is being set, **_value_** will be replaced with the value it is being set to. Values can be of many types, they can be text, numbers, numbers and text, groups or lists. The syntax for each of these varies based on the type, each of which will be outlined in the next section. Please note that you do not need to remember any of the propertyNames, the valid propertyNames along with the type of values they will accept will be outlined both in this guide and throughout the wiki.
+In the above, _**propertyName**_ will be replaced with the name of the property that is being set, **_value_** will be replaced with the value it is being set to. Values can be of many types, they can be booleans, text, numbers, numbers and text, groups or lists. The syntax for each of these varies based on the type, each of which will be outlined in the next section. Please note that you do not need to remember any of the propertyNames, the valid propertyNames along with the type of values they will accept will be outlined both in this guide and throughout the wiki.
 
 Before moving on, it is important to note a small quirk in the json syntax. A comma must be placed following all property values in a group except for the very last property value, for example:
 
@@ -37,12 +37,13 @@ Before moving on, it is important to note a small quirk in the json syntax. A co
 ## Value Types
 The following will provide a list of the common types which will be encountered whilst configuring biomes and their corresponding generators.
 
-### Numbers
-When setting the value of a property to a number, the value should not be surrounded in quotes. For example:
+### Numbers and Booleans
+When setting the value of a property to a number or a boolean, the value should not be surrounded in quotes. For example:
 
     {
       "propertyName1": 1,
-      "propertyName2": 0.25
+      "propertyName2": 0.25,
+      "propertyName3": false
     }
 
 ### Text and Numbers and Text
@@ -79,9 +80,13 @@ Note that the property names "block" and "properties" are required to be a valid
 ### Lists
 Lists act as a single property with multiple values. These values do not require property names, however they must follow the comma convention outlined earlier. In addition, the type of values in a list should almost always be the same. For example:
 
-
+    {
+      "propertyName": [
+        "value1",
+        "value2"
+      ]
+    }
 
 
 ## Biome Properties
 All biomes have a generic set of properties which can be configured. The names of these properties are listed as follows:
-
