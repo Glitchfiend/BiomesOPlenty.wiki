@@ -10,29 +10,29 @@ To configure biomes, you must use specific file names along with the .json file 
 Please note that an error will be displayed within the log on startup should the mod have any difficulties loading a given config file. This is mentioned to provide reassurance that you won't have to pray that any of your changes work if you've made a minor mistake. Instead, GSON (the tool which is responsible for reading the config files) will usually provide information on what it believes the error is. 
 
 ## Data Structure
-All biomes have a generic set of properties which can be configured. Specific property names must be used in order to modify these properties. Below is a list of these names, along with a brief description of what they do.
+All biomes have a generic set of properties which can be configured. Specific property names must be used in order to modify these properties. Below is a list of these names, their data types, and a brief description of what they do.
 
-* (String)  biomeName     The name of a biome, shown in the debug overlay. E.g. "Origin Valley"
-* (Object)  topBlock      The block state for the blocks which cover the ground in a biome. E.g. Grass
-* (Object)  fillerBlock   The block state for the blocks underneath the top layer. E.g. Dirt
-* (Object)  seaFloorBlock The block state for blocks underneath large bodies of water. E.g. Mud
-* (Float)   rootHeight
-* (Float)   variation
-* (Float)   temperature
-* (Float)   rainfall
+* (String) biomeName - The name of a biome, shown in the debug overlay. E.g. "Origin Valley"
+* (Object) topBlock - The block state for the blocks which cover the ground in a biome. E.g. Grass
+* (Object) fillerBlock - The block state for the blocks underneath the top layer. E.g. Dirt
+* (Object) seaFloorBlock - The block state for blocks underneath large bodies of water. E.g. Mud
+* (Float) rootHeight
+* (Float) variation
+* (Float) temperature
+* (Float) rainfall
 * (Integer) color
-* waterColorMultiplier
-* enableRain
-* enableSnow
-* skyColor
-* hasBiomeEssence
-* canSpawnInBiome
-* canGenerateVillages
-* canGenerateRivers
-* beachBiomeId
-* weights
-* generators
-* entities
+* (Integer) waterColorMultiplier
+* (Boolean) enableRain
+* (Boolean) enableSnow
+* (Integer) skyColor
+* (Boolean) hasBiomeEssence
+* (Boolean) canSpawnInBiome
+* (Boolean) canGenerateVillages
+* (Boolean) canGenerateRivers
+* (Integer) beachBiomeId
+* (Object) weights
+* (Object) generators
+* (Array) entities
 
 
 
