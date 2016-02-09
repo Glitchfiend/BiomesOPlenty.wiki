@@ -9,46 +9,55 @@ To configure biomes, you must use specific file names along with the .json file 
 
 Please note that an error will be displayed within the log on startup should the mod have any difficulties loading a given config file. This is mentioned to provide reassurance that you won't have to pray that any of your changes work if you've made a minor mistake. Instead, GSON (the tool which is responsible for reading the config files) will usually provide information on what it believes the error is. 
 
-## Data Structure
-All biomes have a generic set of properties which can be configured. Specific property names must be used in order to modify these properties. Below is a list of these names, their data types, and a brief description of what they do.
+## Basic Data Structure
+All biomes have a generic set of properties which can be configured. Specific property names must be used in order to modify these properties. Below is a list of these names, their data types, and a brief description of what they do. 
 
 * (String) **biomeName** - The name of a biome, shown in the debug overlay. E.g. "Origin Valley"
 
-* (Object) **topBlock** - The block state for the blocks which cover the ground in a biome. E.g. Grass
+* (Block State) **topBlock** - The block state for the blocks which cover the ground in a biome. E.g. Grass
 
-* (Object) **fillerBlock** - The block state for the blocks underneath the top layer. E.g. Dirt
+* (Block State) **fillerBlock** - The block state for the blocks underneath the top layer. E.g. Dirt
 
-* (Object) **seaFloorBlock** - The block state for blocks underneath large bodies of water. E.g. Mud
+* (Block State) **seaFloorBlock** - The block state for blocks underneath large bodies of water. E.g. Mud
 
 * (Float) **rootHeight** - The baseline height for this biome's terrain. Generally somewhere between -2.0 and 2.0
 
 * (Float) **variation** - The amount of deviation from the rootHeight by this biome. Generally between 0.0 and 1.0
 
-* (Float) **temperature**
+* (Float) **temperature** - The temperature of a biome generally between -0.5 and 2.0
 
-* (Float) **rainfall**
+* (Float) **rainfall** - The humidity of a biome from 0.0 to 1.0
 
 * (Integer) **color** - The colour of this biome seen in mapping tools, expressed in the decimal colour representation
 
-* (Integer) **waterColorMultiplier**
+* (Integer) **waterColorMultiplier** - The colour of the water in this biome, expressed in the decimal colour representation
 
-* (Boolean) **enableRain**
+* (Boolean) **enableRain** - A toggle for allowing rain in this biome
 
-* (Boolean) **enableSnow**
+* (Boolean) **enableSnow** - A toggle for allowing snow in this biome
 
-* (Integer) **skyColor**
+* (Integer) **skyColor** - The colour of the sky in this biome, expressed in the decimal colour representation
 
-* (Boolean) **hasBiomeEssence**
-* (Boolean) **canSpawnInBiome**
-* (Boolean) **canGenerateVillages**
-* (Boolean) **canGenerateRivers**
-* (Integer) **beachBiomeId**
-* (Object) **weights**
-* (Object) **generators**
-* (Array) **entities**
+* (Boolean) **hasBiomeEssence** - A toggle for whether biome essence (used by the Biome Radar) can be dropped for this biome
+
+* (Boolean) **canSpawnInBiome** - A toggle for allowing the player to spawn in this biome
+
+* (Boolean) **canGenerateVillages** - A toggle for allowing the generation of villages in this biome
+
+* (Boolean) **canGenerateRivers** - A toggle for allowing the generation of rivers in this biome
+
+* (Integer) **beachBiomeId** - The biome id of beaches adjacent to this biome. Allows for -1 to disable beach generation.
+
+* (Object) **weights** - Contains properties to configure the weight of this biome in each of the available climates
+
+* (Object) **generators** - Contains various nested objects determining the properties of generation features in a biome. E.g. flowers, trees, grasses etc.
+
+* (Array) **entities** - Contains entries for all of the entities which can spawn in this biome. This includes their weights along with min and max group counts.
 
 ## Block State Format
 Block states can be expressed using the following data structure:
+
+
 
 
 
