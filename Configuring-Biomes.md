@@ -57,16 +57,14 @@ All biomes have a generic set of properties which can be configured. Specific pr
 ## Block State Format
 Block states can be expressed using the following data structure:
 
-`   
-{   
-    "block": "<domain>:<block_id>",   
-    "properties":   
-     {   
-        "property1": "value1",   
-        "property2": "value2"   
-    }   
-}   
-`   
+`{   `
+    `"block": "<domain>:<block_id>",   `
+    `"properties":   `
+     `{   `
+        `"property1": "value1",   `
+        `"property2": "value2"   `
+    `}   `
+`}    `
 
 
 
