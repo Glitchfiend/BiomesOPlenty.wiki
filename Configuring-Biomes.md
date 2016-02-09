@@ -12,7 +12,6 @@ Please note that an error will be displayed within the log on startup should the
 ## Basic Data Structure
 All biomes have a generic set of properties which can be configured. Specific property names must be used in order to modify these properties. Below is a list of these names, their data types, and a brief description of what they do. 
 
-|  --- |      ---      |     ---     |
 | Type | Property Name | Description | 
 |  --- |      ---      |     ---     |
 
