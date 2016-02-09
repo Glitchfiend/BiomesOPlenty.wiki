@@ -5,17 +5,17 @@ The immediate reaction for many will be to go to the config/biomesoplenty/ direc
 
 As we modify biomes with each update, we may change the values associated with some of the generators. For example, we may choose to change the amount of trees in a biome. However, the user may have only changed the ground material, and therefore would still expect all other features to use their default settings. If the biome configuration files were pre-generated, these settings would remain the same from the old version of the mod until the file is deleted and regenerated. In addition, each config file is cluttered with masses of options when in fact only a single property has been changed.
 
-To configure biomes, you must use specific file names along with the .json file extension. These files will need to be placed in /config/biomesoplenty/biomes/ for the mod to apply any changes made. Config file names are derived from the in game name of their corresponding biome in lowercase, with underscores (_) instead of spaces. For example, a config file for the 'Origin Valley' will be named origin_valley.json. A quick list of these names for our biomes can be found in the pre-existing biome_ids.json file in /config/biomesoplenty/.
+To configure biomes, you must use specific file names along with the .json file extension. These files will need to be placed in /config/biomesoplenty/biomes/ for the mod to apply any changes made. Config file names are derived from the in game name of their corresponding biome in lowercase, with underscores _ instead of spaces. For example, a config file for the 'Origin Valley' will be named origin_valley.json. A quick list of these names for our biomes can be found in the pre-existing biome_ids.json file in /config/biomesoplenty/.
 
 Please note that an error will be displayed within the log on startup should the mod have any difficulties loading a given config file. This is mentioned to provide reassurance that you won't have to pray that any of your changes work if you've made a minor mistake. Instead, GSON (the tool which is responsible for reading the config files) will usually provide information on what it believes the error is. 
 
 ## Data Structure
 All biomes have a generic set of properties which can be configured. Specific property names must be used in order to modify these properties. Below is a list of these names, their data types, and a brief description of what they do.
 
-* (String) **biomeName ** - The name of a biome, shown in the debug overlay. E.g. "Origin Valley"
-* (Object) **topBlock ** - The block state for the blocks which cover the ground in a biome. E.g. Grass
+* (String) **biomeName** - The name of a biome, shown in the debug overlay. E.g. "Origin Valley"
+* (Object) **topBlock** - The block state for the blocks which cover the ground in a biome. E.g. Grass
 * (Object) **fillerBlock** - The block state for the blocks underneath the top layer. E.g. Dirt
-* (Object) **seaFloorBlock ** - The block state for blocks underneath large bodies of water. E.g. Mud
+* (Object) **seaFloorBlock** - The block state for blocks underneath large bodies of water. E.g. Mud
 * (Float) **rootHeight** - The baseline height for this biome's terrain. Generally somewhere between -2.0 and 2.0
 * (Float) **variation** - The amount of deviation from the rootHeight by this biome. Generally between 0.0 and 1.0
 * (Float) **temperature**
