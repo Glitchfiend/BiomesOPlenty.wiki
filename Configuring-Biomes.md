@@ -58,14 +58,14 @@ All biomes have a generic set of properties which can be configured. Specific pr
 Block states can be expressed using the following data structure:
 
 `
-{
-    "block": "<domaind>:<block_id>",
-    "properties":
-    {
-        "property1": "value1",
-        "property2": "value2"
-    }
-}
+{  
+    "block": "<domaind>:<block_id>",  
+    "properties":  
+    {  
+        "property1": "value1",  
+        "property2": "value2"  
+    }  
+}  
 `
 
 
