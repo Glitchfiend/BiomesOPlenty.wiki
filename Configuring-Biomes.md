@@ -47,3 +47,11 @@ Block states can be expressed using the following data structure:
             "property2": "value2"   
          }   
     }    
+
+## Weights Format
+The following is an example of a weights configuration. Values do not need to be included for every possible climate, however this example shows this for the purpose of showing their names.
+
+    {
+        "ice_cap": 5,
+
+    }
