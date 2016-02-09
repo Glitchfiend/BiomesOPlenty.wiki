@@ -32,7 +32,7 @@ All biomes have a generic set of properties which can be configured. Specific pr
 | Boolean | `canGenerateVillages` | A toggle for allowing the generation of villages in this biome |
 | Boolean | `canGenerateRivers` | A toggle for allowing the generation of rivers in this biome |
 | Integer | `beachBiomeId` | The biome id of beaches adjacent to this biome. Allows for -1 to disable beach generation.  |
-| Weights |  `weights` | Contains properties to configure the weight of this biome in each of the available climates |
+| Weight |  `weights` | Contains properties to configure the weight of this biome in each of the available climates |
 | Object | `generators` | Contains various nested objects determining the properties of generation features in a biome. E.g. flowers, trees, grasses etc. |
 | Array | `entities` | Contains entries for all of the entities which can spawn in this biome. This includes their weights along with min and max group counts. |
 
