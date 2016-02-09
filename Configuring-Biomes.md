@@ -49,9 +49,49 @@ Block states can be expressed using the following data structure:
     }    
 
 ## Weights Format
-The following is an example of a weights configuration. Values do not need to be included for every possible climate, however this example shows this for the purpose of showing their names.
+The following is an example of a weights configuration. Properties do not need to be included for every possible climate, however this example shows this to provide a list of their names.
 
     {
         "ice_cap": 5,
-
+        "tundra": 2,
+        "boreal": 7,
+        "cold_swamp": 3,
+        "wet_temperate": 5,
+        "dry_temperate": 10,
+        "cool_temperate": 9,
+        "warm_temperate": 4,
+        "hot_swamp": 4,
+        "tropical": 8,
+        "ice_cap": 8,
+        "mediteranean": 6,
+        "savanna": 6,
+        "hot_desert": 7,
+        "wasteland": 1,
     }
+
+#Entity Spawn Format
+The following is an example of the entity spawn format. Entity names are case insensitive and contain no spaces or underscores. A dot is used as a mod delimiter (e.g. `biomesoplenty.wasp`). Additional entries can be made to tweak/add spawns for different entities. Suitable values for `creatureType` depending on the entity to be spawned are `MONSTER`, `CREATURE`, `AMBIENT` and `WATER_CREATURE`.
+
+    [
+        {
+            "name": "biomesoplenty.wasp",
+            "creatureType": "MONSTER",
+            "weight": 5,
+            "minGroupCount": 50,
+            "maxGroupCount": 100
+        },
+        {
+            "name": "sheep",
+            "creatureType": "CREATURE",
+            "weight": 5,
+            "minGroupCount": 2,
+            "maxGroupCount": 5
+        },
+        {
+            "name": "squid",
+            "creatureType": "WATER_CREATURE",
+            "weight": 5,
+            "minGroupCount": 8,
+            "maxGroupCount": 10
+        }
+    ]
