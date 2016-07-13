@@ -27,6 +27,11 @@
 * [Kelp Forest](#kelp-forest)  
 * [Mangrove](#mangrove)  
 
+## Sub Biomes
+
+* [Glacier](#glacier)  
+* [Oasis](#oasis)  
+
 # Overworld Biomes
 
 ### Alps
@@ -138,5 +143,19 @@
 ### Mangrove
 
 ![](http://i.imgur.com/ITf4SgG.png)
+
+[Return to top](#top)
+
+# Sub Biomes
+
+### Glacier
+
+![](http://i.imgur.com/XoYUmbc.png)
+
+[Return to top](#top)
+
+### Oasis
+
+![](http://i.imgur.com/ier1fXc.png)
 
 [Return to top](#top)
