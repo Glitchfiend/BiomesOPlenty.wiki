@@ -18,11 +18,14 @@
 
 * [Flower Island](#flower-island)  
 * [Origin Island](#origin-island)  
+* [Tropical Island](#tropical-island)  
+* [Volcanic Island](#volcanic-island)  
 
 ## Ocean Biomes
 
 * [Coral Reef](#coral-reef)  
 * [Kelp Forest](#kelp-forest)  
+* [Mangrove](#mangrove)  
 
 # Overworld Biomes
 
