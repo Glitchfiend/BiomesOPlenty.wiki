@@ -19,13 +19,19 @@
 
 ![](http://i.imgur.com/eYjc3OS.png)
 
+[Return to top](#top)
+
 ### Bamboo Forest
 
 ![](http://i.imgur.com/R8nejw7.png)
 
+[Return to top](#top)
+
 ### Bayou
 
 ![](http://i.imgur.com/ztHF96j.png)
+
+[Return to top](#top)
 
 ### Bog
 
