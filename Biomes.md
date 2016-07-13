@@ -37,34 +37,52 @@
 
 ![](http://i.imgur.com/0Qax3du.png)
 
+[Return to top](#top)
+
 ### Boreal Forest
 
 ![](http://i.imgur.com/Rs4LQNP.png)
+
+[Return to top](#top)
 
 ### Brushland
 
 ![](http://i.imgur.com/fYqv2ME.png)
 
+[Return to top](#top)
+
 ### Chaparral
 
 ![](http://i.imgur.com/o6asgdN.png)
+
+[Return to top](#top)
 
 ### Cherry Blossom Grove
 
 ![](http://i.imgur.com/BPLiSEH.png)
 
+[Return to top](#top)
+
 ### Cold Desert
 
 ![](http://i.imgur.com/gnL9Tp2.png)
+
+[Return to top](#top)
 
 ### Coniferous Forest
 
 ![](http://i.imgur.com/5GTw0BB.png)
 
+[Return to top](#top)
+
 ### Coral Reef
 
 ![](http://i.imgur.com/uk0VFsT.png)
 
+[Return to top](#top)
+
 ### Crag
 
 ![](http://i.imgur.com/UbL1ul6.png)
+
+[Return to top](#top)
