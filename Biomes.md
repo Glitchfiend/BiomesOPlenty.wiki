@@ -14,6 +14,11 @@
 * [Coniferous Forest](#coniferous-forest)  
 * [Crag](#crag)  
 
+## Island Biomes
+
+* [Flower Island](#flower-island)  
+* [Origin Island](#origin-island)  
+
 ## Ocean Biomes
 
 * [Coral Reef](#coral-reef)  
@@ -87,6 +92,32 @@
 
 [Return to top](#top)
 
+# Island Biomes
+
+### Flower Island
+
+![](http://i.imgur.com/HRRnTZD.png)
+
+[Return to top](#top)
+
+### Origin Island
+
+![](http://i.imgur.com/gRqntSN.png)
+
+[Return to top](#top)
+
+### Tropical Island
+
+![](http://i.imgur.com/oF3xbeI.png)
+
+[Return to top](#top)
+
+### Volcanic Island
+
+![](http://i.imgur.com/xoJfLxO.png)
+
+[Return to top](#top)
+
 # Ocean Biomes
 
 ### Coral Reef
@@ -98,5 +129,11 @@
 ### Kelp Forest
 
 ![](http://i.imgur.com/ElpkYPC.png)
+
+[Return to top](#top)
+
+### Mangrove
+
+![](http://i.imgur.com/ITf4SgG.png)
 
 [Return to top](#top)
