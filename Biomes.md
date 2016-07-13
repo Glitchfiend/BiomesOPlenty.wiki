@@ -1,4 +1,4 @@
-**[Coniferous Forest](#coniferous-forest)**
+**[Coniferous Forest](###coniferous-forest)**
 
 ### Alps
 
@@ -36,7 +36,7 @@
 
 ![](http://i.imgur.com/gnL9Tp2.png)
 
-# Coniferous Forest
+### Coniferous Forest
 
 ![](http://i.imgur.com/5GTw0BB.png)
 
