@@ -1,5 +1,7 @@
 # Index
 
+## Overworld Biomes
+
 * [Alps](#alps)  
 * [Bamboo Forest](#bamboo-forest)  
 * [Bayou](#bayou)  
@@ -10,10 +12,13 @@
 * [Cherry Blossom Grove](#cherry-blossom-grove)  
 * [Cold Desert](#cold-desert)  
 * [Coniferous Forest](#coniferous-forest)  
-* [Coral Reef](#coral-reef)  
 * [Crag](#crag)  
 
-# Biomes
+## Ocean Biomes
+
+* [Coral Reef](#coral-reef)  
+
+# Overworld Biomes
 
 ### Alps
 
@@ -75,14 +80,16 @@
 
 [Return to top](#top)
 
-### Coral Reef
-
-![](http://i.imgur.com/uk0VFsT.png)
-
-[Return to top](#top)
-
 ### Crag
 
 ![](http://i.imgur.com/UbL1ul6.png)
+
+[Return to top](#top)
+
+# Ocean Biomes
+
+### Coral Reef
+
+![](http://i.imgur.com/uk0VFsT.png)
 
 [Return to top](#top)
