@@ -13,6 +13,8 @@
 * [Coral Reef](#coral-reef)  
 * [Crag](#crag)  
 
+# Biomes
+
 ### Alps
 
 ![](http://i.imgur.com/eYjc3OS.png)
