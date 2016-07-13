@@ -1,8 +1,15 @@
-[Coniferous Forest](#coniferous-forest)
-[Coniferous Forest](#coniferous-forest)
-[Coniferous Forest](#coniferous-forest)
-[Coniferous Forest](#coniferous-forest)
-[Coniferous Forest](#coniferous-forest)
+* [Alps](#alps)  
+* [Bamboo Forest](#bamboo-forest)  
+* [Bayou](#bayou)  
+* [Bog](#bog)  
+* [Boreal Forest](#boreal-forest)  
+* [Brushland](#brushland)  
+* [Chaparral](#chaparral)  
+* [Cherry Blossom Grove](#cherry-blossom-grove)  
+* [Cold Desert](#cold-desert)  
+* [Coniferous Forest](#coniferous-forest)  
+* [Coral Reef](#coral-reef)  
+* [Crag](#crag)  
 
 ### Alps
 
@@ -28,7 +35,7 @@
 
 ![](http://i.imgur.com/fYqv2ME.png)
 
-### Chapparal
+### Chaparral
 
 ![](http://i.imgur.com/o6asgdN.png)
 
