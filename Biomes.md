@@ -17,6 +17,7 @@
 ## Ocean Biomes
 
 * [Coral Reef](#coral-reef)  
+* [Kelp Forest](#kelp-forest)  
 
 # Overworld Biomes
 
@@ -91,5 +92,11 @@
 ### Coral Reef
 
 ![](http://i.imgur.com/uk0VFsT.png)
+
+[Return to top](#top)
+
+### Kelp Forest
+
+![](http://i.imgur.com/ElpkYPC.png)
 
 [Return to top](#top)
