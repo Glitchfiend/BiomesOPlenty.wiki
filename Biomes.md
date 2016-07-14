@@ -13,6 +13,10 @@
 * [Cold Desert](#cold-desert)  
 * [Coniferous Forest](#coniferous-forest)  
 * [Crag](#crag)  
+* [Crag](#crag)  
+* [Crag](#crag)  
+* [Crag](#crag)  
+* [Crag](#crag)  
 
 ## Island Biomes
 
