@@ -83,13 +83,13 @@
 
 ### Bamboo Forest
 
-![](http://i.imgur.com/R8nejw7.png)
+![](http://i.imgur.com/Z3I5Wss.png)
 
 [Return to top](#top)
 
 ### Bayou
 
-![](http://i.imgur.com/ztHF96j.png)
+![](http://i.imgur.com/bnMLtvj.png)
 
 [Return to top](#top)
 
@@ -227,7 +227,7 @@
 
 ### Marsh
 
-![](http://i.imgur.com/8tFS55v.png)
+![](http://i.imgur.com/cE9rh9G.png)
 
 [Return to top](#top)
 
