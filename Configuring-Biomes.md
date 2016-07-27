@@ -1,3 +1,7 @@
+# PLEASE READ
+
+**To disable biomes, you can change their IDs in biome_ids.json to -1.  Specific features like poison ivy, quicksand, thorns, and so on, can also be disabled in the world creation customization menu when you go to create a new world.  Simply click Customize below the world type button, and go to the 3rd page.**
+
 ## Getting Started
 Please note that configuring biomes intended for advanced users who are experienced with Forge, understand the JSON syntax and are able to recognise the context surrounding certain options (i.e. when certain options can and cannot be used). This may seem like a given, but there will be some who wish to simply change a certain setting without recognising the logic behind what they need to do, and consequently complain when their setup doesn't work. 
 
