@@ -79,11 +79,23 @@
 
 ![](http://i.imgur.com/eYjc3OS.png)
 
+**Details:**
+
+Property     | Info
+------------ | -------
+Grass Colour | Default
+
 [Return to top](#top)
 
 ### Bamboo Forest
 
 ![](http://i.imgur.com/Z3I5Wss.png)
+
+**Details:**
+
+Property     | Info
+------------ | -------
+Grass Colour | Mixed: `0xD4DB55`, `0xBBDD54`, `0xA3E053`
 
 [Return to top](#top)
 
