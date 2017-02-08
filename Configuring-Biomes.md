@@ -2,7 +2,7 @@
 
 **To disable biomes, you can change their IDs in biome_ids.json to -1.  Specific features like poison ivy, quicksand, thorns, and so on, can also be disabled in the world creation customization menu when you go to create a new world.  Simply click Customize below the world type button, and go to the 3rd page.**
 
-# Example config files
+## Example config files
 [Disable gems in BoP biomes](https://raw.githubusercontent.com/Glitchfiend/BiomesOPlenty/master/config%20examples/Remove%20Gems.zip)
 
 ## Getting Started
