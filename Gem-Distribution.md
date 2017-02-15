@@ -11,16 +11,16 @@
 
 | Steppe          | Rainforest           | Seasonal Forest        | Lavender Fields | Lush Swamp | Mushroom Island | Snowy Coniferous Forest | Mountain |
 
-| Xeric Shrubland | Sacred Springs       | Shield                 | Meadow | Moor | | Snowy Forest | Overgrown Cliffs |
+| Xeric Shrubland | Sacred Springs       | Shield                 | Meadow | Moor |. | Snowy Forest | Overgrown Cliffs |
 
-| Mesa            | Tropical Island      | Temperature Rainforest | Orchard | Marsh | | Tundra | |
+| Mesa            | Tropical Island      | Temperature Rainforest | Orchard | Marsh |. | Tundra |. |
 
-| Savanna         | Tropical Rainforest  | Woodland               | Prairie | Land Of Lakes | | Cold Taiga | |
+| Savanna         | Tropical Rainforest  | Woodland               | Prairie | Land Of Lakes |. | Cold Taiga | .|
 
-| Wasteland       | Jungle               | Forest                 | Shrubland | Ominous Woods | | Taiga | |
+| Wasteland       | Jungle               | Forest                 | Shrubland | Ominous Woods |. | Taiga |. |
 
-| Volcanic Island | Flower Island        | Birch Forest           | Plains | Quagmire | | Mega Taiga | |
+| Volcanic Island | Flower Island        | Birch Forest           | Plains | Quagmire | .| Mega Taiga |. |
 
-|                 |                      | Roofed Forest          | | Wetland | | | |
+|         .        |            .          | Roofed Forest          |. | Wetland |. |. |. |
 
-|                 |                      |                        | | Swampland | | | |
+|       .          |            .          |       .                 | .| Swampland |. | .|. |
