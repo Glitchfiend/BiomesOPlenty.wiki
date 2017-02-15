@@ -1,6 +1,6 @@
 --------------------------------------------------------------------------------------
 | Ruby            | Topaz                 | Amber                  | Peridot         | 
---------------------------------------------------------------------------------------
+|-----------------|-----------------------|------------------------|-----------------|
 | Brushland       | Bamboo Forest         | Boreal Forest          | Chaparral       |
 | Lush Desert     | Cherry Blossom Grove  | Coniferous Forest      | Flower Field    | 
 | Desert/Oasis    | Eucalyptus Forest     | Grove                  | Grassland       | 
