@@ -6,6 +6,8 @@
 
 **[Commands](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Commands)**
 
+**[Gem Distribution](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Gem Distribution)**
+
 **Features**
 
 ![](http://i.imgur.com/TUKJvrZ.png) [Biomes](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Biomes)  
