@@ -11,7 +11,6 @@
 | Wasteland       | Jungle                | Forest                 | Shrubland       | 
 | Volcanic Island | Flower Island         | Birch Forest           | Plains          | 
 |                 |                       | Roofed Forest          |                 | 
---------------------------------------------------------------------------------------
 
 | Malachite     | Sapphire        | Tanzanite               | Emerald          |
 |---------------|-----------------|-------------------------|------------------|
@@ -27,4 +26,3 @@
 | Quagmire      |                 | Mega Taiga              |                  |
 | Wetland       |                 |                         |                  |
 | Swampland     |                 |                         |                  |
---------------------------------------------------------------------------------
