@@ -12,12 +12,11 @@
 | Wasteland       | Jungle                | Forest                 | Shrubland       | 
 | Volcanic Island | Flower Island         | Birch Forest           | Plains          | 
 |                 |                       | Roofed Forest          |                 | 
-|                 |                       |                        |                 | 
 --------------------------------------------------------------------------------------
 
 --------------------------------------------------------------------------------
 | Malachite     | Sapphire        | Tanzanite               | Emerald          |
---------------------------------------------------------------------------------
+|---------------|-----------------|-------------------------|------------------|
 | Bayou         | Coral Reef      | Cold Desert             | Extreme Hills    |
 | Bog           | Kelp Forest     | Dead Forest             | Alps             |
 | Dead Swamp    | Mangrove        | Ice Plains/Glacier      | Crag             |
