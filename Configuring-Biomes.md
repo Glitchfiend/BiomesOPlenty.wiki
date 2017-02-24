@@ -73,7 +73,7 @@ The following is an example of a weights configuration. Properties do not need t
         "mediteranean": 6,
         "savanna": 6,
         "hot_desert": 7,
-        "wasteland": 1,
+        "wasteland": 1
     }
 
 ## Entity Spawn Format
