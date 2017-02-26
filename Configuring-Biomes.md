@@ -69,7 +69,6 @@ The following is an example of a weights configuration. Properties do not need t
         "warm_temperate": 4,
         "hot_swamp": 4,
         "tropical": 8,
-        "ice_cap": 8,
         "mediteranean": 6,
         "savanna": 6,
         "hot_desert": 7,
