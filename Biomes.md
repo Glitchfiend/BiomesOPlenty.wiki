@@ -149,7 +149,7 @@ Grass Colour | Mixed: `0xD4DB55`, `0xBBDD54`, `0xA3E053`
 
 ### Crag
 
-![](http://i.imgur.com/UbL1ul6.png)
+![](http://i.imgur.com/gXp9tb9.png)
 
 [Return to top](#top)
 
@@ -263,13 +263,13 @@ Grass Colour | Mixed: `0xD4DB55`, `0xBBDD54`, `0xA3E053`
 
 ### Mystic Grove
 
-![](http://i.imgur.com/UlniyUr.png)
+![](http://i.imgur.com/5m3U2s9.png)
 
 [Return to top](#top)
 
 ### Ominous Woods
 
-![](http://i.imgur.com/zMejbbD.png)
+![](http://i.imgur.com/RDd1eyK.png)
 
 [Return to top](#top)
 
@@ -377,7 +377,7 @@ Grass Colour | Mixed: `0xD4DB55`, `0xBBDD54`, `0xA3E053`
 
 ### Wasteland
 
-![](http://i.imgur.com/hJdLT9A.png)
+![](http://i.imgur.com/PTjZsnE.png)
 
 [Return to top](#top)
 
