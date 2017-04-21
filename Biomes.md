@@ -77,7 +77,7 @@
 
 * [Corrupted Sands](#corrupted-sands)  
 * [Fungi Forest](#fungi-forest)  
-* [PHantasmagoric Inferno](#phantasmagoric-inferno)  
+* [Phantasmagoric Inferno](#phantasmagoric-inferno)  
 * [Polar Chasm](#polar-chasm)  
 * [Undergarden](#undergarden)  
 * [Visceral Heap](#visceral-heap)  
