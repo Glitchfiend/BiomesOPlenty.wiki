@@ -469,7 +469,7 @@ Grass Colour | Mixed: `0xD4DB55`, `0xBBDD54`, `0xA3E053`
 
 ### Fungi Forest
 
-![](http://i.imgur.com/ier1fXc.png)
+![](http://i.imgur.com/Z1fgB4a.png)
 
 [Return to top](#top)
 
@@ -493,6 +493,6 @@ Grass Colour | Mixed: `0xD4DB55`, `0xBBDD54`, `0xA3E053`
 
 ### Visceral Heap
 
-![](http://i.imgur.com/ier1fXc.png)
+![](http://i.imgur.com/RcCkwgL.png)
 
 [Return to top](#top)
