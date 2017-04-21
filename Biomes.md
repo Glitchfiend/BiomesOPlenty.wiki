@@ -73,6 +73,15 @@
 * [Glacier](#glacier)  
 * [Oasis](#oasis)  
 
+## Nether Biomes
+
+* [Corrupted Sands](#corrupted-sands)  
+* [Fungi Forest](#fungi-forest)  
+* [PHantasmagoric Inferno](#phantasmagoric-inferno)  
+* [Polar Chasm](#polar-chasm)  
+* [Undergarden](#undergarden)  
+* [Visceral Heap](#visceral-heap)  
+
 # Overworld Biomes
 
 ### Alps
