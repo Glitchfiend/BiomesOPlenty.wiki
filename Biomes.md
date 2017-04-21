@@ -149,7 +149,7 @@ Grass Colour | Mixed: `0xD4DB55`, `0xBBDD54`, `0xA3E053`
 
 ### Crag
 
-![](http://i.imgur.com/gXp9tb9.png)
+![](http://i.imgur.com/pScidm5.png)
 
 [Return to top](#top)
 
@@ -454,6 +454,44 @@ Grass Colour | Mixed: `0xD4DB55`, `0xBBDD54`, `0xA3E053`
 [Return to top](#top)
 
 ### Oasis
+
+![](http://i.imgur.com/ier1fXc.png)
+
+[Return to top](#top)
+
+# Nether Biomes
+
+### Corrupted Sands
+
+![](http://i.imgur.com/rAYxrvQ.png)
+
+[Return to top](#top)
+
+### Fungi Forest
+
+![](http://i.imgur.com/ier1fXc.png)
+
+[Return to top](#top)
+
+### Phantasmagoric Inferno
+
+![](http://i.imgur.com/KHIlRSw.png)
+
+[Return to top](#top)
+
+### Polar Chasm
+
+![](http://i.imgur.com/vks14do.png)
+
+[Return to top](#top)
+
+### Undergarden
+
+![](http://i.imgur.com/KfcDiKM.png)
+
+[Return to top](#top)
+
+### Visceral Heap
 
 ![](http://i.imgur.com/ier1fXc.png)
 
