@@ -6,7 +6,7 @@
 
 **[Commands](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Commands)**
 
-**[Gem Distribution](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Gem Distribution)**
+**[Gem Distribution](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Gem-Distribution)**
 
 **Features**
 
