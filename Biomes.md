@@ -362,7 +362,7 @@
 
 ### Tropical Rainforest
 
-![](http://i.imgur.com/V1FNyNh.png)
+![](http://i.imgur.com/GCoc504.png)
 
 [Return to top](#top)
 
