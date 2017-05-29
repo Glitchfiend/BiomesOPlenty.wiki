@@ -98,7 +98,7 @@
 
 ### Bayou
 
-![](http://i.imgur.com/bnMLtvj.png)
+![](http://i.imgur.com/XDze7fr.png)
 
 [Return to top](#top)
 
@@ -308,7 +308,7 @@
 
 ### Redwood Forest
 
-![](http://i.imgur.com/KyFNK3C.png)
+![](http://i.imgur.com/PPshndX.png)
 
 [Return to top](#top)
 
@@ -380,7 +380,7 @@
 
 ### Wetland
 
-![](http://i.imgur.com/8bDUTDs.png)
+![](http://i.imgur.com/KoRjh2t.png)
 
 [Return to top](#top)
 
@@ -412,7 +412,7 @@
 
 ### Tropical Island
 
-![](http://i.imgur.com/oF3xbeI.png)
+![](http://i.imgur.com/WtA2TZv.png)
 
 [Return to top](#top)
 
