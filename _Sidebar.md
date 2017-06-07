@@ -10,7 +10,7 @@
 
 **Features**
 
-![](http://i.imgur.com/TUKJvrZ.png) [Biomes](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Biomes)  
+![](http://i.imgur.com/guIquOw.png) [Biomes](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Biomes)  
 ![](http://i.imgur.com/OA3lJss.png) [Blocks](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Blocks)  
 ![](http://i.imgur.com/tbXDAU4.png) [Items](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Items)  
 ![](http://i.imgur.com/a9uJL3T.png) [Mobs](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Mobs)  
