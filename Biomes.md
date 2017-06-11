@@ -20,12 +20,12 @@
 * [Flower Field](#flower-field)  
 * [Grassland](#grassland)  
 * [Grove](#grove)  
-* [Heathland](#heathland)  
 * [Highland](#highland)  
 * [Land of Lakes](#land-of-lakes)  
 * [Lavender Fields](#lavender-fields)  
 * [Lush Desert](#lush-desert)  
 * [Lush Swamp](#lush-swamp)  
+* [Mangrove](#mangrove)  
 * [Maple Woods](#maple-woods)  
 * [Marsh](#marsh)  
 * [Meadow](#meadow)  
@@ -66,7 +66,6 @@
 
 * [Coral Reef](#coral-reef)  
 * [Kelp Forest](#kelp-forest)  
-* [Mangrove](#mangrove)  
 
 ## Sub Biomes
 
@@ -192,12 +191,6 @@
 
 [Return to top](#top)
 
-### Heathland
-
-![](http://i.imgur.com/SJKPuO3.png)
-
-[Return to top](#top)
-
 ### Highland
 
 ![](http://i.imgur.com/Su9DcFg.png)
@@ -230,7 +223,7 @@
 
 ### Mangrove
 
-![](http://i.imgur.com/ITf4SgG.png)
+![](http://i.imgur.com/i1NMcBB.png)
 
 [Return to top](#top)
 
