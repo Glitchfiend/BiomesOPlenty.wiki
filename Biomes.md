@@ -86,13 +86,13 @@
 
 ### Alps
 
-![](http://i.imgur.com/eYjc3OS.png)
+![](http://i.imgur.com/lJ3qQXZ.png)
 
 [Return to top](#top)
 
 ### Bamboo Forest
 
-![](http://i.imgur.com/Z3I5Wss.png)
+![](http://i.imgur.com/ZDQxDCK.png)
 
 [Return to top](#top)
 
@@ -104,7 +104,7 @@
 
 ### Bog
 
-![](http://i.imgur.com/0Qax3du.png)
+![](http://i.imgur.com/JYSWOyf.png)
 
 [Return to top](#top)
 
@@ -122,7 +122,7 @@
 
 ### Chaparral
 
-![](http://i.imgur.com/o6asgdN.png)
+![](http://i.imgur.com/06YbmqU.png)
 
 [Return to top](#top)
 
@@ -188,7 +188,7 @@
 
 ### Grove
 
-![](http://i.imgur.com/kX5zTB9.png)
+![](http://i.imgur.com/PPUdC5C.png)
 
 [Return to top](#top)
 
@@ -200,7 +200,7 @@
 
 ### Highland
 
-![](http://i.imgur.com/noi16lJ.png)
+![](http://i.imgur.com/Su9DcFg.png)
 
 [Return to top](#top)
 
@@ -218,7 +218,7 @@
 
 ### Lush Desert
 
-![](http://i.imgur.com/j6Azyfl.png)
+![](http://i.imgur.com/KBA7Bez.png)
 
 [Return to top](#top)
 
@@ -228,9 +228,15 @@
 
 [Return to top](#top)
 
+### Mangrove
+
+![](http://i.imgur.com/ITf4SgG.png)
+
+[Return to top](#top)
+
 ### Maple Woods
 
-![](http://i.imgur.com/yDfT1v2.png)
+![](http://i.imgur.com/5ngecUv.png)
 
 [Return to top](#top)
 
@@ -254,7 +260,7 @@
 
 ### Mountain
 
-![](http://i.imgur.com/tmXxNYy.png)
+![](http://i.imgur.com/xiUwUYu.png)
 
 [Return to top](#top)
 
@@ -284,7 +290,7 @@
 
 ### Overgrown Cliffs
 
-![](http://i.imgur.com/OSiHJIp.png)
+![](http://i.imgur.com/pQcspID.png)
 
 [Return to top](#top)
 
@@ -362,7 +368,7 @@
 
 ### Tropical Rainforest
 
-![](http://i.imgur.com/GCoc504.png)
+![](http://i.imgur.com/RWDTSIz.png)
 
 [Return to top](#top)
 
@@ -392,7 +398,7 @@
 
 ### Xeric Shrubland
 
-![](http://i.imgur.com/vyZvsUI.png)
+![](http://i.imgur.com/aW4mGek.png)
 
 [Return to top](#top)
 
@@ -412,7 +418,7 @@
 
 ### Tropical Island
 
-![](http://i.imgur.com/WtA2TZv.png)
+![](http://i.imgur.com/Q5TYRKu.jpg)
 
 [Return to top](#top)
 
@@ -433,12 +439,6 @@
 ### Kelp Forest
 
 ![](http://i.imgur.com/ElpkYPC.png)
-
-[Return to top](#top)
-
-### Mangrove
-
-![](http://i.imgur.com/ITf4SgG.png)
 
 [Return to top](#top)
 
