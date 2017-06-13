@@ -3,13 +3,13 @@
 | Brushland       | Bamboo Forest         | Boreal Forest          | Chaparral       |
 | Lush Desert     | Cherry Blossom Grove  | Coniferous Forest      | Flower Field    | 
 | Desert/Oasis    | Eucalyptus Forest     | Grove                  | Grassland       | 
-| Outback         | Mystic Grove          | Redwood Forest         | Heathland       | 
-| Steppe          | Rainforest            | Seasonal Forest        | Lavender Fields | 
-| Xeric Shrubland | Sacred Springs        | Shield                 | Meadow          | 
-| Mesa            | Tropical Island       | Temperature Rainforest | Orchard         | 
-| Savanna         | Tropical Rainforest   | Woodland               | Prairie         | 
-| Wasteland       | Jungle                | Forest                 | Shrubland       | 
-| Volcanic Island | Flower Island         | Birch Forest           | Plains          | 
+| Outback         | Mystic Grove          | Redwood Forest         | Lavender Fields |
+| Steppe          | Rainforest            | Seasonal Forest        | Meadow          | 
+| Xeric Shrubland | Sacred Springs        | Shield                 | Orchard         | 
+| Mesa            | Tropical Island       | Temperature Rainforest | Prairie         | 
+| Savanna         | Tropical Rainforest   | Woodland               | Shrubland       | 
+| Wasteland       | Jungle                | Forest                 | Plains          | 
+| Volcanic Island | Flower Island         | Birch Forest           |                 | 
 |                 |                       | Roofed Forest          |                 | 
 
 | ![](http://i.imgur.com/05pn74K.png) Malachite     | ![](http://i.imgur.com/deaAriF.png) Sapphire        | ![](http://i.imgur.com/YCSjkva.png) Tanzanite               | ![](http://i.imgur.com/qlwGxWv.png) Emerald          |
