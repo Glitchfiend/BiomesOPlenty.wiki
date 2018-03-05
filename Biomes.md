@@ -373,7 +373,7 @@
 
 ### Wasteland
 
-![](http://i.imgur.com/PTjZsnE.png)
+![](https://i.imgur.com/kLWyGmc.png)
 
 [Return to top](#top)
 
