@@ -69,6 +69,7 @@
 
 ## Sub Biomes
 
+* [Pasture](#pasture)  
 * [Glacier](#glacier)  
 * [Oasis](#oasis)  
 
@@ -289,7 +290,7 @@
 
 ### Prairie
 
-![](http://i.imgur.com/vLYec2J.png)
+![](https://i.imgur.com/Vt8KENE.png)
 
 [Return to top](#top)
 
@@ -436,6 +437,12 @@
 [Return to top](#top)
 
 # Sub Biomes
+
+### Pasture
+
+![](https://i.imgur.com/bMNej7J.png)
+
+[Return to top](#top)
 
 ### Glacier
 
