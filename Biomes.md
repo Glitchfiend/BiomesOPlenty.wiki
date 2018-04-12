@@ -175,7 +175,7 @@
 
 ### Flower Field
 
-![](http://i.imgur.com/W11ON5k.png)
+![](https://i.imgur.com/Q7Pvjrt.png)
 
 [Return to top](#top)
 
@@ -187,7 +187,7 @@
 
 ### Grove
 
-![](http://i.imgur.com/PPUdC5C.png)
+![](https://i.imgur.com/OOg2AUU.png)
 
 [Return to top](#top)
 
