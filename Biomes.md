@@ -440,7 +440,7 @@
 
 ### Pasture
 
-![](https://i.imgur.com/bMNej7J.png)
+![](https://i.imgur.com/RraSSoF.png)
 
 [Return to top](#top)
 
