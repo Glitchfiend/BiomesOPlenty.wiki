@@ -466,7 +466,7 @@
 
 ### Fungi Forest
 
-![](http://i.imgur.com/qmfg3n2.png)
+![](https://i.imgur.com/QAC9iyy.png)
 
 [Return to top](#top)
 
