@@ -460,7 +460,7 @@
 
 ### Corrupted Sands
 
-![](http://i.imgur.com/rAYxrvQ.png)
+![](https://i.imgur.com/HHtbQuP.png)
 
 [Return to top](#top)
 
@@ -472,7 +472,7 @@
 
 ### Phantasmagoric Inferno
 
-![](http://i.imgur.com/KHIlRSw.png)
+![](https://i.imgur.com/yNQAbSv.png)
 
 [Return to top](#top)
 
