@@ -392,7 +392,7 @@
 
 ### Xeric Shrubland
 
-![](http://i.imgur.com/aW4mGek.png)
+![](https://i.imgur.com/8DE39Cx.png)
 
 [Return to top](#top)
 
