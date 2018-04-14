@@ -55,6 +55,12 @@
 * [Woodland](#woodland)  
 * [Xeric Shrubland](#xeric-shrubland)  
 
+## Sub Biomes
+
+* [Pasture](#pasture)  
+* [Glacier](#glacier)  
+* [Oasis](#oasis)  
+
 ## Island Biomes
 
 * [Flower Island](#flower-island)  
@@ -66,12 +72,6 @@
 
 * [Coral Reef](#coral-reef)  
 * [Kelp Forest](#kelp-forest)  
-
-## Sub Biomes
-
-* [Pasture](#pasture)  
-* [Glacier](#glacier)  
-* [Oasis](#oasis)  
 
 ## Nether Biomes
 
@@ -396,6 +396,26 @@
 
 [Return to top](#top)
 
+# Sub Biomes
+
+### Pasture
+
+![](https://i.imgur.com/RraSSoF.png)
+
+[Return to top](#top)
+
+### Glacier
+
+![](http://i.imgur.com/XoYUmbc.png)
+
+[Return to top](#top)
+
+### Oasis
+
+![](http://i.imgur.com/ier1fXc.png)
+
+[Return to top](#top)
+
 # Island Biomes
 
 ### Flower Island
@@ -433,26 +453,6 @@
 ### Kelp Forest
 
 ![](http://i.imgur.com/ElpkYPC.png)
-
-[Return to top](#top)
-
-# Sub Biomes
-
-### Pasture
-
-![](https://i.imgur.com/RraSSoF.png)
-
-[Return to top](#top)
-
-### Glacier
-
-![](http://i.imgur.com/XoYUmbc.png)
-
-[Return to top](#top)
-
-### Oasis
-
-![](http://i.imgur.com/ier1fXc.png)
 
 [Return to top](#top)
 
