@@ -472,13 +472,7 @@
 
 ### Phantasmagoric Inferno
 
-![](https://i.imgur.com/yNQAbSv.png)
-
-[Return to top](#top)
-
-### Polar Chasm
-
-![](http://i.imgur.com/vks14do.png)
+![](https://i.imgur.com/4przCD8.png)
 
 [Return to top](#top)
 
