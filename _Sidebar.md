@@ -11,21 +11,21 @@
 **Blocks**
 
 ![](https://i.imgur.com/lDsziZ1.png) [Grass](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Grass)  
-![](https://i.imgur.com/lDsziZ1.png) [Dirt](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Dirt)  
-![](https://i.imgur.com/lDsziZ1.png) [White Sand](https://github.com/Glitchfiend/BiomesOPlenty/wiki/White-Sand)  
-![](https://i.imgur.com/lDsziZ1.png) [White Sandstone](https://github.com/Glitchfiend/BiomesOPlenty/wiki/White-Sandstone)  
-![](https://i.imgur.com/lDsziZ1.png) [Dried Sand](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Dried-Sand)  
+![](https://i.imgur.com/2Od4kL5.png) [Dirt](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Dirt)  
+![](https://i.imgur.com/nax9U5z.png) [White Sand](https://github.com/Glitchfiend/BiomesOPlenty/wiki/White-Sand)  
+![](https://i.imgur.com/kAxovij.png) [White Sandstone](https://github.com/Glitchfiend/BiomesOPlenty/wiki/White-Sandstone)  
+![](https://i.imgur.com/qOToeLQ.png) [Dried Sand](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Dried-Sand)  
 ![](https://i.imgur.com/lDsziZ1.png) [Hardened Ice](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Hardened-Ice)  
 ![](https://i.imgur.com/lDsziZ1.png) [Mud](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Mud)  
 ![](https://i.imgur.com/lDsziZ1.png) [Mud Bricks](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Mud-Bricks)  
 ![](https://i.imgur.com/lDsziZ1.png) [Bamboo Thatching](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Bamboo-Thatching)  
-![](https://i.imgur.com/lDsziZ1.png) [Ash](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Ash)  
-![](https://i.imgur.com/lDsziZ1.png) [Flesh](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Flesh)  
-![](https://i.imgur.com/lDsziZ1.png) [Hive Block](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Hive-Block)  
-![](https://i.imgur.com/lDsziZ1.png) [Honeycomb Block](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Honeycomb-Block)  
-![](https://i.imgur.com/lDsziZ1.png) [Honey Block](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Honey-Block)  
-![](https://i.imgur.com/lDsziZ1.png) [Celestial Crystal](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Celestial-Crystal)  
-![](https://i.imgur.com/lDsziZ1.png) [Biome Essence Ore](https://github.com/Glitchfiend/BiomesOPlenty/Biome-Essence-Ore)  
+![](https://i.imgur.com/oCeuUv4.png) [Ash](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Ash)  
+![](https://i.imgur.com/FfzEdkf.png) [Flesh](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Flesh)  
+![](https://i.imgur.com/0wdTT5n.png) [Hive Block](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Hive-Block)  
+![](https://i.imgur.com/QoOQJfD.png) [Honeycomb Block](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Honeycomb-Block)  
+![](https://i.imgur.com/6wUMmuL.png) [Honey Block](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Honey-Block)  
+![](https://i.imgur.com/zJ2mmsA.png) [Celestial Crystal](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Celestial-Crystal)  
+![](https://i.imgur.com/LEHe0tC.png) [Biome Essence Ore](https://github.com/Glitchfiend/BiomesOPlenty/Biome-Essence-Ore)  
 
 **Trees**
 
@@ -58,9 +58,9 @@
 
 ![](https://i.imgur.com/lDsziZ1.png) [Foliage](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Foliage)  
 ![](https://i.imgur.com/D2fCexr.png) [Plants](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Plants)  
-![](https://i.imgur.com/lDsziZ1.png) [Flowers](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Flowers)  
-![](https://i.imgur.com/lDsziZ1.png) [Mushrooms](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Mushrooms)  
-![](https://i.imgur.com/lDsziZ1.png) [Lilypads](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Lilypads)  
+![](https://i.imgur.com/kNK6fB0.png) [Flowers](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Flowers)  
+![](https://i.imgur.com/eventpM.png) [Mushrooms](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Mushrooms)  
+![](https://i.imgur.com/IJQq7VC.png) [Lilypads](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Lilypads)  
 ![](https://i.imgur.com/lDsziZ1.png) [Vines](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Vines)  
 
 **Decorations**
@@ -78,7 +78,7 @@
 ![](https://i.imgur.com/cf9to9X.png) [Celestial Crystal Shard](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Celestial-Crystal-Shard)  
 ![](https://i.imgur.com/BP3iR0n.png) [Biome Essence](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Biome-Essence)  
 ![](https://i.imgur.com/ARxtR1v.png) [Flower Basket](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Flower-Basket)  
-![](https://i.imgur.com/lDsziZ1.png) [Boat](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Boat)  
+![](https://i.imgur.com/ie4YPPG.png) [Boat](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Boat)  
 ![](https://i.imgur.com/1iJXLRN.png) [Jar](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Jar)  
 ![](https://i.imgur.com/Yh1oq8N.png) [Terrestrial Artifact](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Terrestrial-Artifact)  
 ![](https://i.imgur.com/t761MdB.png) [Biome Finder](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Biome-Finder)  
