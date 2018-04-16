@@ -19,7 +19,7 @@
 ![](https://i.imgur.com/lDsziZ1.png) [Mud](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Mud)  
 ![](https://i.imgur.com/lDsziZ1.png) [Mud Bricks](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Mud-Bricks)  
 ![](https://i.imgur.com/lDsziZ1.png) [Bamboo Thatching](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Bamboo-Thatching)  
-![](https://i.imgur.com/lDsziZ1.png) [Ash Block](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Ash-Block)  
+![](https://i.imgur.com/lDsziZ1.png) [Ash](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Ash)  
 ![](https://i.imgur.com/lDsziZ1.png) [Flesh](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Flesh)  
 ![](https://i.imgur.com/lDsziZ1.png) [Hive Block](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Hive-Block)  
 ![](https://i.imgur.com/lDsziZ1.png) [Honeycomb Block](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Honeycomb-Block)  
@@ -69,10 +69,29 @@
 
 **Items**
 
-![](https://i.imgur.com/lDsziZ1.png) [Boat](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Boat)  
+![](https://i.imgur.com/lDsziZ1.png) [Mud Ball](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Mud-Ball)  
+![](https://i.imgur.com/lDsziZ1.png) [Mud Brick](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Mud-Brick)  
+![](https://i.imgur.com/lDsziZ1.png) [Pile of Ashes](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Pile-of-Ashes)  
+![](https://i.imgur.com/lDsziZ1.png) [Chunk of Flesh](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Chunk-of-Flesh)  
+![](https://i.imgur.com/lDsziZ1.png) [Empty Honeycomb](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Empty Honeycomb)  
+![](https://i.imgur.com/lDsziZ1.png) [Pixie Dust](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Pixie-Dust)  
+![](https://i.imgur.com/lDsziZ1.png) [Celestial Crystal Shard](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Celestial-Crystal-Shard)  
+![](https://i.imgur.com/lDsziZ1.png) [Biome Essence](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Biome-Essence)  
 ![](https://i.imgur.com/lDsziZ1.png) [Flower Basket](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Flower-Basket)  
+![](https://i.imgur.com/lDsziZ1.png) [Boat](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Boat)  
 ![](https://i.imgur.com/lDsziZ1.png) [Jar](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Jar)  
 ![](https://i.imgur.com/lDsziZ1.png) [Biome Finder](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Biome-Finder)  
+![](https://i.imgur.com/lDsziZ1.png) [Record](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Record)  
+
+**Food**
+
+![](https://i.imgur.com/lDsziZ1.png) [Berry](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Berry)  
+![](https://i.imgur.com/lDsziZ1.png) [Pear](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Pear)  
+![](https://i.imgur.com/lDsziZ1.png) [Peach](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Peach)  
+![](https://i.imgur.com/lDsziZ1.png) [Persimmon](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Persimmon)  
+![](https://i.imgur.com/lDsziZ1.png) [Filled Honeycomb](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Filled-Honeycomb)  
+![](https://i.imgur.com/lDsziZ1.png) [Shroom Powder](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Shroom-Powder)  
+![](https://i.imgur.com/lDsziZ1.png) [Flower Basket](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Flower-Basket)  
 
 **Gems**
 
@@ -84,3 +103,8 @@
 ![](https://i.imgur.com/lDsziZ1.png) [Sapphire](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Sapphire)  
 ![](https://i.imgur.com/lDsziZ1.png) [Tanzanite](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Tanzanite)  
 ![](https://i.imgur.com/lDsziZ1.png) [Ender Amethyst](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Ender-Amethyst)  
+
+**Mobs**
+
+![](https://i.imgur.com/lDsziZ1.png) [Pixie](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Pixie)  
+![](https://i.imgur.com/lDsziZ1.png) [Nether Wasp](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Nether-Wasp)  
