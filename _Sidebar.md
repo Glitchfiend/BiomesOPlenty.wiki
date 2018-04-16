@@ -15,10 +15,10 @@
 ![](https://i.imgur.com/nax9U5z.png) [White Sand](https://github.com/Glitchfiend/BiomesOPlenty/wiki/White-Sand)  
 ![](https://i.imgur.com/kAxovij.png) [White Sandstone](https://github.com/Glitchfiend/BiomesOPlenty/wiki/White-Sandstone)  
 ![](https://i.imgur.com/qOToeLQ.png) [Dried Sand](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Dried-Sand)  
-![](https://i.imgur.com/lDsziZ1.png) [Hardened Ice](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Hardened-Ice)  
-![](https://i.imgur.com/lDsziZ1.png) [Mud](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Mud)  
-![](https://i.imgur.com/lDsziZ1.png) [Mud Bricks](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Mud-Bricks)  
-![](https://i.imgur.com/lDsziZ1.png) [Bamboo Thatching](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Bamboo-Thatching)  
+![](https://i.imgur.com/jnAovVP.png) [Hardened Ice](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Hardened-Ice)  
+![](https://i.imgur.com/sK7exeY.png) [Mud](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Mud)  
+![](https://i.imgur.com/3Two7Be.png) [Mud Bricks](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Mud-Bricks)  
+![](https://i.imgur.com/KfLb3e2.png) [Bamboo Thatching](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Bamboo-Thatching)  
 ![](https://i.imgur.com/oCeuUv4.png) [Ash](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Ash)  
 ![](https://i.imgur.com/FfzEdkf.png) [Flesh](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Flesh)  
 ![](https://i.imgur.com/0wdTT5n.png) [Hive Block](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Hive-Block)  
@@ -57,7 +57,7 @@
 **Plants**
 
 ![](https://i.imgur.com/lDsziZ1.png) [Foliage](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Foliage)  
-![](https://i.imgur.com/D2fCexr.png) [Plants](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Plants)  
+![](https://i.imgur.com/oqHwlC0.png) [Plants](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Plants)  
 ![](https://i.imgur.com/kNK6fB0.png) [Flowers](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Flowers)  
 ![](https://i.imgur.com/eventpM.png) [Mushrooms](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Mushrooms)  
 ![](https://i.imgur.com/IJQq7VC.png) [Lilypads](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Lilypads)  
