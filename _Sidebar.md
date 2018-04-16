@@ -80,8 +80,9 @@
 ![](https://i.imgur.com/lDsziZ1.png) [Flower Basket](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Flower-Basket)  
 ![](https://i.imgur.com/lDsziZ1.png) [Boat](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Boat)  
 ![](https://i.imgur.com/lDsziZ1.png) [Jar](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Jar)  
+![](https://i.imgur.com/lDsziZ1.png) [Terrestrial Artifact](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Terrestrial-Artifact)  
 ![](https://i.imgur.com/lDsziZ1.png) [Biome Finder](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Biome-Finder)  
-![](https://i.imgur.com/lDsziZ1.png) [Record](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Record)  
+![](https://i.imgur.com/lDsziZ1.png) [Record - Wanderer](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Record-Wanderer)  
 
 **Food**
 
