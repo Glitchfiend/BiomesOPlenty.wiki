@@ -13,13 +13,13 @@
 
 ![](https://i.imgur.com/lDsziZ1.png) [Grass](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Grass)  
 ![](https://i.imgur.com/lDsziZ1.png) [Dirt](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Dirt)  
-![](https://i.imgur.com/lDsziZ1.png) [White Sand](https://github.com/Glitchfiend/BiomesOPlenty/wiki/White Sand)  
-![](https://i.imgur.com/lDsziZ1.png) [Dried Sand](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Dried Sand)  
-![](https://i.imgur.com/lDsziZ1.png) [Hardened Ice](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Hardened Ice)  
+![](https://i.imgur.com/lDsziZ1.png) [White Sand](https://github.com/Glitchfiend/BiomesOPlenty/wiki/White-Sand)  
+![](https://i.imgur.com/lDsziZ1.png) [Dried Sand](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Dried-Sand)  
+![](https://i.imgur.com/lDsziZ1.png) [Hardened Ice](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Hardened-Ice)  
 ![](https://i.imgur.com/lDsziZ1.png) [Ash](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Ash)  
 ![](https://i.imgur.com/lDsziZ1.png) [Mud](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Mud)  
 ![](https://i.imgur.com/lDsziZ1.png) [Flesh](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Flesh)  
-![](https://i.imgur.com/lDsziZ1.png) [Celestial Crystal](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Celestial Crystal)  
+![](https://i.imgur.com/lDsziZ1.png) [Celestial Crystal](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Celestial-Crystal)  
 
 **Plants**
 
@@ -36,4 +36,4 @@
 ![](https://i.imgur.com/lDsziZ1.png) [Malachite](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Malachite)  
 ![](https://i.imgur.com/lDsziZ1.png) [Sapphire](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Sapphire)  
 ![](https://i.imgur.com/lDsziZ1.png) [Tanzanite](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Tanzanite)  
-![](https://i.imgur.com/lDsziZ1.png) [Ender Amethyst](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Ender Amethyst)  
+![](https://i.imgur.com/lDsziZ1.png) [Ender Amethyst](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Ender-Amethyst)  
