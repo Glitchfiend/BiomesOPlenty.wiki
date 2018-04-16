@@ -483,6 +483,6 @@
 
 ### Visceral Heap
 
-![](http://i.imgur.com/RcCkwgL.png)
+![](https://i.imgur.com/P1v4UFA.png)
 
 [Return to top](#top)
