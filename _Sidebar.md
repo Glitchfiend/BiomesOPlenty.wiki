@@ -61,7 +61,7 @@
 ![](https://i.imgur.com/kNK6fB0.png) [Flowers](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Flowers)  
 ![](https://i.imgur.com/eventpM.png) [Mushrooms](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Mushrooms)  
 ![](https://i.imgur.com/IJQq7VC.png) [Lilypads](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Lilypads)  
-![](https://i.imgur.com/lDsziZ1.png) [Vines](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Vines)  
+![](https://i.imgur.com/Gdky2sI.png) [Vines](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Vines)  
 
 **Decorations**
 
