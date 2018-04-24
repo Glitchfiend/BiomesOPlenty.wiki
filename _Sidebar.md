@@ -74,7 +74,6 @@
 ![](https://i.imgur.com/ME9Hqh2.png) [Pile of Ashes](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Pile-of-Ashes)  
 ![](https://i.imgur.com/jhEIDhO.png) [Chunk of Flesh](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Chunk-of-Flesh)  
 ![](https://i.imgur.com/FuQKKrG.png) [Empty Honeycomb](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Empty-Honeycomb)  
-![](https://i.imgur.com/nydWrU2.png) [Pixie Dust](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Pixie-Dust)  
 ![](https://i.imgur.com/cf9to9X.png) [Celestial Crystal Shard](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Celestial-Crystal-Shard)  
 ![](https://i.imgur.com/BP3iR0n.png) [Biome Essence](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Biome-Essence)  
 ![](https://i.imgur.com/ARxtR1v.png) [Flower Basket](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Flower-Basket)  
