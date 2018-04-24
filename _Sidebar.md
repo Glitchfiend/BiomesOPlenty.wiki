@@ -106,5 +106,4 @@
 
 **Mobs**
 
-![](https://i.imgur.com/lDsziZ1.png) [Pixie](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Pixie)  
 ![](https://i.imgur.com/lDsziZ1.png) [Nether Wasp](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Nether-Wasp)  
