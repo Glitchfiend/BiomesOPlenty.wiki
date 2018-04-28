@@ -106,17 +106,33 @@
 
 ![](http://i.imgur.com/ynqII4Q.png)
 
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Tropical      | 0.95        | 0.9      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows, Parrots |
+
 ### Fen
 
 ![](http://i.imgur.com/F7Mdw26.png)
+
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Cold Swamp    | 0.4         | 0.4      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
 
 ### Flower Field
 
 ![](https://i.imgur.com/Q7Pvjrt.png)
 
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Warm Temperate| 0.6         | 0.7      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
+
 ### Grassland
 
 ![](http://i.imgur.com/O2q4Nis.png)
+
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Cool Temperate, Wet Temperate | 0.6         | 0.7      | ![](https://i.imgur.com/V85isgn.png) | Sheep, Pigs, Chickens, Cows, Horses, Donkeys |
 
 ### Grove
 
@@ -130,17 +146,33 @@
 
 ![](http://i.imgur.com/Su9DcFg.png)
 
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Cool Temperate| 0.55        | 0.8      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
+
 ### Land of Lakes
 
 ![](http://i.imgur.com/DWl57iy.png)
+
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Cold Swamp    | 0.5         | 0.9      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
 
 ### Lavender Fields
 
 ![](http://i.imgur.com/2lw3kNg.png)
 
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Mediterranean | 0.7         | 0.7      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
+
 ### Lush Desert
 
 ![](http://i.imgur.com/KBA7Bez.png)
+
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Savanna       | 1.2         | 0.4      | ![](https://i.imgur.com/V85isgn.png) | Sheep, Pigs, Chickens, Cows, Rabbits |
 
 ### Lush Swamp
 
