@@ -6,6 +6,8 @@
 |---------------|-------------|----------|----------|-----------|
 | Ice Cap, Tundra | -0.25       | 0.3      | ![](https://i.imgur.com/6AP9HWT.png)         | Llamas |
 
+The Alps are a snowy, mountainous biome with tall peaks, and slopes dotted with fir trees.  Hot springs can also be found in the sides of the mountains.  Emeralds can also be found underground in the Alps.
+
 ### Bamboo Forest
 
 ![](http://i.imgur.com/ZDQxDCK.png)
@@ -13,6 +15,8 @@
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
 | Tropical      | 0.9         | 0.85     | ![](https://i.imgur.com/6AP9HWT.png) | N/A |
+
+The Bamboo Forest is a dense, tropical forest filled with tall bamboo trees.  The forest floor is covered with podzol and a variety of different grasses.
 
 ### Bayou
 
@@ -22,6 +26,8 @@
 |---------------|-------------|----------|----------|-----------|
 | Hot Swamp     | 0.95        | 0.9      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
 
+The Bayou is a hot swamp with willow trees that stick out of the murky water.  Lily pads can also be commonly found covering the surface of the water.
+
 ### Bog
 
 ![](http://i.imgur.com/JYSWOyf.png)
@@ -29,6 +35,8 @@
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
 | Cold Swamp    | 0.5         | 0.9      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
+
+The Bog is a more forested swamp biome, with lots of thin trees, bushes, and other plants.  Water pools frequently dot the surface of the Bog.
 
 ### Boreal Forest
 
@@ -38,6 +46,8 @@
 |---------------|-------------|----------|----------|-----------|
 | Boreal        | 0.3         | 0.6      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows, Wolves, Rabbits |
 
+The Boreal Forest is a dense, hilly forest biome, with oak, birch, and spruce trees.
+
 ### Brushland
 
 ![](http://i.imgur.com/fYqv2ME.png)
@@ -45,6 +55,8 @@
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
 | Savanna       | 1.5         | 0.1      | ![](https://i.imgur.com/V85isgn.png) | Sheep, Pigs, Chickens, Cows, Rabbits |
+
+The Brushland is a hot, dry biome with ebony trees and lots of grass.
 
 ### Chaparral
 
@@ -54,6 +66,8 @@
 |---------------|-------------|----------|----------|-----------|
 | Mediterranean | 0.8         | 0.4      | ![](https://i.imgur.com/V85isgn.png) | Sheep, Pigs, Chickens, Cows, Horses, Donkeys, Rabbits |
 
+The Chaparral is a warm, hilly biome with lots of exposed stone on the surface, and plenty of small bushes.  Rose bushes are also fairly common in the Chaparral.
+
 ### Cherry Blossom Grove
 
 ![](http://i.imgur.com/BPLiSEH.png)
@@ -61,6 +75,8 @@
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
 | Cool Temperate| 0.55        | 0.8      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
+
+The Cherry Blossom Grove is a lush paradise of flowers and pink/white cherry blossom trees.
 
 ### Cold Desert
 
@@ -70,6 +86,8 @@
 |---------------|-------------|----------|----------|-----------|
 | Ice Cap       | 0.2         | 0.0      | ![](https://i.imgur.com/6AP9HWT.png) | Polar Bears |
 
+The Cold Desert is a frozen wasteland that doesn't receive any rain or snow.
+
 ### Coniferous Forest
 
 ![](http://i.imgur.com/5GTw0BB.png)
@@ -77,6 +95,8 @@
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
 | Boreal        | 0.45        | 0.5      | ![](https://i.imgur.com/V85isgn.png) | Sheep, Pigs, Chickens, Cows, Wolves, Rabbits |
+
+The Coniferous Forest is a dense forest with tall fir trees.  Bluebell flowers are also commonly found along the forest floor.
 
 ### Crag
 
@@ -86,6 +106,8 @@
 |---------------|-------------|----------|----------|-----------|
 | Cold Swamp    | 0.5         | 0.5      | ![](https://i.imgur.com/6AP9HWT.png) | N/A |
 
+The Crag is a massive mountain biome with lots of stone and sparse grass.  Peaks of the Crag can sometimes reach the world height limit.  Emeralds can also be found underground in the Crag.
+
 ### Dead Forest
 
 ![](http://i.imgur.com/mmTfUlj.png)
@@ -93,6 +115,8 @@
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
 | Boreal        | 0.3         | 0.3      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
+
+The Dead Forest is a cold, dreary biome with lots of dead trees, and some spruce trees here and there.
 
 ### Dead Swamp
 
@@ -102,6 +126,8 @@
 |---------------|-------------|----------|----------|-----------|
 | Cold Swamp    | 0.55        | 0.9      | ![](https://i.imgur.com/6AP9HWT.png) | N/A |
 
+The Dead Swamp is a mucky, gloomy biome with sparse, dead trees.  The color of the grass and water is reminiscent of the vanilla Swampland biome pre-Minecraft 1.7.2.
+
 ### Eucalyptus Forest
 
 ![](http://i.imgur.com/ynqII4Q.png)
@@ -109,6 +135,8 @@
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
 | Tropical      | 0.95        | 0.9      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows, Parrots |
+
+The Eucalyptus Forest is a warm, tropical biome with tall rainbow eucalyptus trees, and lots of bushes covering the ground.
 
 ### Fen
 
@@ -118,6 +146,8 @@
 |---------------|-------------|----------|----------|-----------|
 | Cold Swamp    | 0.4         | 0.4      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
 
+The Fen is a forested swamp biome with dark oak trees, and lots of plants.
+
 ### Flower Field
 
 ![](https://i.imgur.com/Q7Pvjrt.png)
@@ -125,6 +155,8 @@
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
 | Warm Temperate| 0.6         | 0.7      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
+
+The Flower Field is a lush, vibrant biome with tons of flowers covering the ground.  Tulips are the most common type of flower found here, but a few others can be found as well.
 
 ### Grassland
 
@@ -134,6 +166,8 @@
 |---------------|-------------|----------|----------|-----------|
 | Cool Temperate, Wet Temperate | 0.6         | 0.7      | ![](https://i.imgur.com/V85isgn.png) | Sheep, Pigs, Chickens, Cows, Horses, Donkeys |
 
+The Grassland is a sparse, grassy biome with rolling hills, and lots of sugar cane.  The biome is reminiscent of the vanilla Swamp biome pre-Minecraft 1.8.
+
 ### Grove
 
 ![](https://i.imgur.com/OOg2AUU.png)
@@ -142,6 +176,8 @@
 |---------------|-------------|----------|----------|-----------|
 | Cool Temperate| 0.55        | 0.9      | ![](https://i.imgur.com/V85isgn.png) | Sheep, Pigs, Chickens, Cows |
 
+The Grove is a forest biome with thin poplar trees, and lots of flowers.
+
 ### Highland
 
 ![](http://i.imgur.com/Su9DcFg.png)
@@ -149,6 +185,8 @@
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
 | Cool Temperate| 0.55        | 0.8      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
+
+The Highland is a temperate mountain biome, with lots of high grass.  Emeralds can also be found underground in the Highland.
 
 ### Land of Lakes
 
@@ -230,6 +268,8 @@
 |---------------|-------------|----------|----------|-----------|
 | Dry Temperate | 0.5         | 0.1      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Wolves, Llamas |
 
+Emeralds can also be found underground in the Mountain.
+
 ### Mystic Grove
 
 ![](http://i.imgur.com/5m3U2s9.png)
@@ -269,6 +309,8 @@
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
 | Tropical      | 0.95        | 0.75     | ![](https://i.imgur.com/6AP9HWT.png) | Ocelots, Parrots |
+
+Emeralds can also be found underground in the Overgrown Cliffs.
 
 ### Prairie
 
