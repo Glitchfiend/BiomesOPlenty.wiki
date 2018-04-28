@@ -2,6 +2,10 @@
 
 ![](http://i.imgur.com/lJ3qQXZ.png)
 
+| Climate(s) | Temperature | Humidity |
+|------------|-------------|----------|
+| Ice Cap    | -0.25       | 0.3      |
+
 ### Bamboo Forest
 
 ![](http://i.imgur.com/ZDQxDCK.png)
