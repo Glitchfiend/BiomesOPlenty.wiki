@@ -79,6 +79,10 @@
 
 ![](https://i.imgur.com/OOg2AUU.png)
 
+| Climate Zones | Temperature | Humidity | Villages? | Creatures |
+|---------------|-------------|----------|-----------|-----------|
+| Cool Temperate| 0.55        | 0.9      | ![](https://i.imgur.com/V85isgn.png)         | Sheep, Pigs, Chickens, Cows |
+
 ### Highland
 
 ![](http://i.imgur.com/Su9DcFg.png)
