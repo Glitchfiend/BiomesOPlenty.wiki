@@ -5,6 +5,7 @@
 | Climate(s) | Temperature | Humidity |
 |------------|-------------|----------|
 | Ice Cap    | -0.25       | 0.3      |
+| Tundra     |             |          |
 
 ### Bamboo Forest
 
