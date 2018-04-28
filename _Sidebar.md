@@ -83,4 +83,4 @@
 
 **Mobs**
 
-![](https://i.imgur.com/lDsziZ1.png) [Nether Wasp](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Nether-Wasp)  
+![](https://i.imgur.com/lKIpEDl.png) [Nether Wasp](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Nether-Wasp)  
