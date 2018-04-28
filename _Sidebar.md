@@ -4,9 +4,11 @@
 
 **[Gem Distribution](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Gem-Distribution)**
 
-**Features**
+**Biomes**
 
-![](http://i.imgur.com/guIquOw.png) [Biomes](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Biomes)  
+![](http://i.imgur.com/guIquOw.png) [Overworld Biomes](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Biomes)  
+![](https://i.imgur.com/cZbiKK3.png) [Nether Biomes](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Nether-Biomes)  
+![](https://i.imgur.com/cZbiKK3.png) [End Biomes](https://github.com/Glitchfiend/BiomesOPlenty/wiki/End-Biomes)  
 
 **Blocks**
 
