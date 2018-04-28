@@ -2,10 +2,10 @@
 
 ![](http://i.imgur.com/lJ3qQXZ.png)
 
-| Climate Zones | Temperature | Humidity | Villages? |
-|---------------|-------------|----------|-----------|
-| Ice Cap       | -0.25       | 0.3      | ![](https://i.imgur.com/6AP9HWT.png)         |
-| Tundra        |             |          |           |
+| Climate Zones | Temperature | Humidity | Villages? | Creatures |
+|---------------|-------------|----------|-----------|-----------|
+| Ice Cap       | -0.25       | 0.3      | ![](https://i.imgur.com/6AP9HWT.png)         | Llamas |
+| Tundra        |             |          |           |           |
 
 ### Bamboo Forest
 
