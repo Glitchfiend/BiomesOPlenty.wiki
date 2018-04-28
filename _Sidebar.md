@@ -11,7 +11,7 @@
 **Blocks**
 
 ![](https://i.imgur.com/sunhU4x.png) [Grass](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Grass)  
-![](https://i.imgur.com/2Od4kL5.png) [Dirt](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Dirt)  
+![](https://i.imgur.com/7KRALM4.png) [Dirt](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Dirt)  
 ![](https://i.imgur.com/nax9U5z.png) [White Sand](https://github.com/Glitchfiend/BiomesOPlenty/wiki/White-Sand)  
 ![](https://i.imgur.com/kAxovij.png) [White Sandstone](https://github.com/Glitchfiend/BiomesOPlenty/wiki/White-Sandstone)  
 ![](https://i.imgur.com/qOToeLQ.png) [Dried Sand](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Dried-Sand)  
