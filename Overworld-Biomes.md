@@ -10,17 +10,33 @@
 
 ![](http://i.imgur.com/ZDQxDCK.png)
 
+| Climate Zones | Temperature | Humidity | Villages? | Creatures |
+|---------------|-------------|----------|-----------|-----------|
+| Tropical      | 0.9         | 0.85     | ![](https://i.imgur.com/6AP9HWT.png) | N/A |
+
 ### Bayou
 
 ![](http://i.imgur.com/XDze7fr.png)
+
+| Climate Zones | Temperature | Humidity | Villages? | Creatures |
+|---------------|-------------|----------|-----------|-----------|
+| Hot Swamp     | 0.95        | 0.9      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
 
 ### Bog
 
 ![](http://i.imgur.com/JYSWOyf.png)
 
+| Climate Zones | Temperature | Humidity | Villages? | Creatures |
+|---------------|-------------|----------|-----------|-----------|
+| Cold Swamp    | 0.5         | 0.9      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
+
 ### Boreal Forest
 
 ![](http://i.imgur.com/Rs4LQNP.png)
+
+| Climate Zones | Temperature | Humidity | Villages? | Creatures |
+|---------------|-------------|----------|-----------|-----------|
+| Boreal        | 0.3         | 0.6      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows, Wolves, Rabbits |
 
 ### Brushland
 
@@ -34,29 +50,57 @@
 
 ![](http://i.imgur.com/06YbmqU.png)
 
+| Climate Zones | Temperature | Humidity | Villages? | Creatures |
+|---------------|-------------|----------|-----------|-----------|
+| Mediterranean | 0.8         | 0.4      | ![](https://i.imgur.com/V85isgn.png) | Sheep, Pigs, Chickens, Cows, Horses, Donkeys, Rabbits |
+
 ### Cherry Blossom Grove
 
 ![](http://i.imgur.com/BPLiSEH.png)
+
+| Climate Zones | Temperature | Humidity | Villages? | Creatures |
+|---------------|-------------|----------|-----------|-----------|
+| Cool Temperate| 0.55        | 0.8      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
 
 ### Cold Desert
 
 ![](http://i.imgur.com/gnL9Tp2.png)
 
+| Climate Zones | Temperature | Humidity | Villages? | Creatures |
+|---------------|-------------|----------|-----------|-----------|
+| Ice Cap       | 0.2         | 0.0      | ![](https://i.imgur.com/6AP9HWT.png) | Polar Bears |
+
 ### Coniferous Forest
 
 ![](http://i.imgur.com/5GTw0BB.png)
+
+| Climate Zones | Temperature | Humidity | Villages? | Creatures |
+|---------------|-------------|----------|-----------|-----------|
+| Boreal        | 0.45        | 0.5      | ![](https://i.imgur.com/V85isgn.png) | Sheep, Pigs, Chickens, Cows, Wolves, Rabbits |
 
 ### Crag
 
 ![](http://i.imgur.com/pScidm5.png)
 
+| Climate Zones | Temperature | Humidity | Villages? | Creatures |
+|---------------|-------------|----------|-----------|-----------|
+| Cold Swamp    | 0.5         | 0.5      | ![](https://i.imgur.com/6AP9HWT.png) | N/A |
+
 ### Dead Forest
 
 ![](http://i.imgur.com/mmTfUlj.png)
 
+| Climate Zones | Temperature | Humidity | Villages? | Creatures |
+|---------------|-------------|----------|-----------|-----------|
+| Boreal        | 0.3         | 0.3      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
+
 ### Dead Swamp
 
 ![](http://i.imgur.com/VsJPfB5.png)
+
+| Climate Zones | Temperature | Humidity | Villages? | Creatures |
+|---------------|-------------|----------|-----------|-----------|
+| Cold Swamp    | 0.55        | 0.9      | ![](https://i.imgur.com/6AP9HWT.png) | N/A |
 
 ### Eucalyptus Forest
 
