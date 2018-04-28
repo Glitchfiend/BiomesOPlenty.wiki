@@ -1,5 +1,3 @@
-## Biomes
-
 ### Corrupted Sands
 
 ![](https://i.imgur.com/HHtbQuP.png)
