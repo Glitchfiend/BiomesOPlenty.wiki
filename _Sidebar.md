@@ -71,7 +71,7 @@
 ![](https://i.imgur.com/FuQKKrG.png) [Empty Honeycomb](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Empty-Honeycomb)  
 ![](https://i.imgur.com/ARxtR1v.png) [Flower Basket](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Flower-Basket)  
 ![](https://i.imgur.com/ie4YPPG.png) [Boat](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Boat)  
-![](https://i.imgur.com/puj0sKB.png) [Record - Wanderer](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Record-Wanderer)  
+![](https://i.imgur.com/puj0sKB.png) [Wanderer Record](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Wanderer-Record)  
 
 **Food**
 
