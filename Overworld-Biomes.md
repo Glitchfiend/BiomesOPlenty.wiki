@@ -250,85 +250,169 @@
 
 ![](http://i.imgur.com/sEz59oQ.png)
 
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Warm Temperate| 0.7         | 0.7      | ![](https://i.imgur.com/V85isgn.png) | Sheep, Pigs, Chickens, Cows, Horses, Donkeys |
+
 ### Outback
 
 ![](http://i.imgur.com/B92zfiT.png)
+
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Hot Desert    | 2.0         | 0.05     | ![](https://i.imgur.com/V85isgn.png) | Rabbits |
 
 ### Overgrown Cliffs
 
 ![](http://i.imgur.com/pQcspID.png)
 
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Tropical      | 0.95        | 0.75     | ![](https://i.imgur.com/6AP9HWT.png) | Ocelots, Parrots |
+
 ### Prairie
 
 ![](https://i.imgur.com/Vt8KENE.png)
+
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Warm Temperate| 0.8         | 0.3      | ![](https://i.imgur.com/V85isgn.png) | Sheep, Pigs, Chickens, Cows, Horses, Donkeys |
 
 ### Quagmire
 
 ![](http://i.imgur.com/1spX2MU.png)
 
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Cold Swamp    | 0.55        | 0.9      | ![](https://i.imgur.com/6AP9HWT.png) | N/A |
+
 ### Rainforest
 
 ![](http://i.imgur.com/hYVcZbU.png)
+
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Tropical      | 0.95        | 1.2      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows, Parrots |
 
 ### Redwood Forest
 
 ![](http://i.imgur.com/PPshndX.png)
 
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Warm Temperate| 0.7         | 0.7      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
+
 ### Sacred Springs
 
 ![](http://i.imgur.com/4nNgfuh.png)
+
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Tropical      | 0.85        | 0.9      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
 
 ### Seasonal Forest
 
 ![](http://i.imgur.com/XpVOGWn.png)
 
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Cool Temperate| 0.4         | 0.8      | ![](https://i.imgur.com/V85isgn.png) | Sheep, Pigs, Chickens, Cows, Wolves |
+
 ### Shield
 
 ![](http://i.imgur.com/tt81vbp.png)
+
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Boreal        | 0.4         | 0.8      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
 
 ### Shrubland
 
 ![](http://i.imgur.com/DDXvnun.png)
 
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Dry Temperate, Mediterranean | 0.6         | 0.05      | ![](https://i.imgur.com/V85isgn.png) | Sheep, Pigs, Chickens, Cows, Horses, Donkeys, Llamas, Rabbits |
+
 ### Snowy Coniferous Forest
 
 ![](http://i.imgur.com/ZC7Dx6l.png)
+
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Tundra        | -0.25       | 0.5      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows, Wolves, Rabbits |
 
 ### Snowy Forest
 
 ![](http://i.imgur.com/QgbAdKA.png)
 
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Tundra        | -0.25       | 0.5      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows, Rabbits |
+
 ### Steppe
 
 ![](http://i.imgur.com/CELpUYM.png)
+
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Dry Temperate | 0.75        | 0.1      | ![](https://i.imgur.com/V85isgn.png) | Sheep, Pigs, Chickens, Cows, Horses, Donkeys, Llamas, Rabbits |
 
 ### Temperate Rainforest
 
 ![](http://i.imgur.com/pyFyn7L.png)
 
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Wet Temperate | 0.75        | 1.2      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
+
 ### Tropical Rainforest
 
 ![](http://i.imgur.com/RWDTSIz.png)
+
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Tropical      | 1.0         | 1.0      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows, Ocelots, Parrots |
 
 ### Tundra
 
 ![](http://i.imgur.com/RR89aoZ.png)
 
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Tundra        | 0.25        | 0.5      | ![](https://i.imgur.com/6AP9HWT.png) | Rabbits |
+
 ### Wasteland
 
 ![](https://i.imgur.com/kLWyGmc.png)
+
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Wasteland     | 2.0         | 0.0      | ![](https://i.imgur.com/6AP9HWT.png) | N/A |
 
 ### Wetland
 
 ![](http://i.imgur.com/KoRjh2t.png)
 
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Wet Temperate, Cold Swamp | 0.6         | 0.7      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
+
 ### Woodland
 
 ![](http://i.imgur.com/aUZX2DG.png)
 
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Warm Temperate| 0.7         | 0.5      | ![](https://i.imgur.com/V85isgn.png) | Sheep, Pigs, Chickens, Cows |
+
 ### Xeric Shrubland
 
 ![](https://i.imgur.com/8DE39Cx.png)
+
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Hot Desert    | 1.75         | 0.1      | ![](https://i.imgur.com/V85isgn.png) | Rabbits |
 
 ***
 
@@ -336,14 +420,25 @@
 
 ![](https://i.imgur.com/RraSSoF.png)
 
+| Parent Biome | Temperature | Humidity | Creatures |
+|--------------|-------------|----------|-----------|
+| Prairie      | 0.8         | 0.3      | N/A |
+
 ### Glacier
 
 ![](http://i.imgur.com/XoYUmbc.png)
+
+| Parent Biome | Temperature | Humidity | Creatures |
+|--------------|-------------|----------|-----------|
+| Ice Plains   | -0.5        | 0.2      | Polar Bears |
 
 ### Oasis
 
 ![](http://i.imgur.com/ier1fXc.png)
 
+| Parent Biome | Temperature | Humidity | Creatures |
+|--------------|-------------|----------|-----------|
+| Desert       | 2.0         | 0.5      | Sheep, Pigs, Chickens, Cows, Rabbits |
 
 ***
 
@@ -351,17 +446,33 @@
 
 ![](http://i.imgur.com/HRRnTZD.png)
 
+| Parent Biome | Temperature | Humidity | Creatures |
+|--------------|-------------|----------|-----------|
+| Ocean        | 0.8         | 0.8      | N/A       |
+
 ### Origin Island
 
 ![](http://i.imgur.com/gRqntSN.png)
+
+| Parent Biome | Temperature | Humidity | Creatures |
+|--------------|-------------|----------|-----------|
+| Ocean        | 0.6         | 0.6      | Sheep, Pigs, Chickens, Cows |
 
 ### Tropical Island
 
 ![](http://i.imgur.com/Q5TYRKu.jpg)
 
+| Parent Biome | Temperature | Humidity | Creatures |
+|--------------|-------------|----------|-----------|
+| Ocean        | 0.95        | 1.0      | Parrots   |
+
 ### Volcanic Island
 
 ![](http://i.imgur.com/xoJfLxO.png)
+
+| Parent Biome | Temperature | Humidity | Creatures |
+|--------------|-------------|----------|-----------|
+| Ocean        | 1.2         | 0.2      | N/A       |
 
 ***
 
@@ -369,6 +480,14 @@
 
 ![](http://i.imgur.com/uk0VFsT.png)
 
+| Parent Biome | Temperature | Humidity | Creatures |
+|--------------|-------------|----------|-----------|
+| Ocean        | 0.5         | 0.5      | Squids    |
+
 ### Kelp Forest
 
 ![](http://i.imgur.com/ElpkYPC.png)
+
+| Parent Biome | Temperature | Humidity | Creatures |
+|--------------|-------------|----------|-----------|
+| Ocean        | 0.5         | 0.5      | Squids    |
