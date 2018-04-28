@@ -115,6 +115,11 @@
 
 ![](http://i.imgur.com/6cqKu1A.png)
 
+| Climate Zones | Temperature | Humidity | Villages? | Creatures |
+|---------------|-------------|----------|-----------|-----------|
+| Cool Temperate| 0.4         | 0.7      | ![](https://i.imgur.com/V85isgn.png)         | Sheep, Pigs, Chickens, Cows, Rabbits |
+| Boreal        |             |          |           |           |
+
 ### Moor
 
 ![](http://i.imgur.com/NwQwGOX.png)
