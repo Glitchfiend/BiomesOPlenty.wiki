@@ -2,10 +2,10 @@
 
 ![](http://i.imgur.com/lJ3qQXZ.png)
 
-| Climate Zones | Temperature | Humidity |
-|---------------|-------------|----------|
-| Ice Cap       | -0.25       | 0.3      |
-| Tundra        |             |          |
+| Climate Zones | Temperature | Humidity | Villages? |
+|---------------|-------------|----------|-----------|
+| Ice Cap       | -0.25       | 0.3      | X         |
+| Tundra        |             |          |           |
 
 ### Bamboo Forest
 
