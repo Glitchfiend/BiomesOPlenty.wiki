@@ -6,7 +6,7 @@
 
 **Biomes**
 
-![](https://i.imgur.com/KudZkMb.png) [Overworld Biomes](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Biomes)  
+![](https://i.imgur.com/KudZkMb.png) [Overworld Biomes](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Overworld-Biomes)  
 ![](https://i.imgur.com/kLhpi5K.png) [Nether Biomes](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Nether-Biomes)  
 ![](https://i.imgur.com/51TBesx.png) [End Biomes](https://github.com/Glitchfiend/BiomesOPlenty/wiki/End-Biomes)  
 
