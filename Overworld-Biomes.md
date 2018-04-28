@@ -27,6 +27,10 @@
 
 ![](http://i.imgur.com/fYqv2ME.png)
 
+| Climate Zones | Temperature | Humidity | Villages? | Creatures |
+|---------------|-------------|----------|-----------|-----------|
+| Savanna       | 1.5         | 0.1      | ![](https://i.imgur.com/V85isgn.png)         | Sheep, Pigs, Chickens, Cows, Rabbits |
+
 ### Chaparral
 
 ![](http://i.imgur.com/06YbmqU.png)
