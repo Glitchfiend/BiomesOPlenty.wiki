@@ -178,17 +178,33 @@
 
 ![](http://i.imgur.com/epGBJ6d.png)
 
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Wet Temperate | 0.7         | 1.0      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
+
 ### Mangrove
 
 ![](http://i.imgur.com/i1NMcBB.png)
+
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Hot Swamp     | 0.85        | 0.3      | ![](https://i.imgur.com/6AP9HWT.png) | N/A |
 
 ### Maple Woods
 
 ![](http://i.imgur.com/5ngecUv.png)
 
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Boreal        | 0.25        | 0.8      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows, Wolves, Rabbits |
+
 ### Marsh
 
 ![](http://i.imgur.com/cE9rh9G.png)
+
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Wet Temperate | 0.6         | 0.8      | ![](https://i.imgur.com/6AP9HWT.png) | N/A |
 
 ### Meadow
 
@@ -202,17 +218,33 @@
 
 ![](http://i.imgur.com/NwQwGOX.png)
 
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Cold Swamp    | 0.55        | 1.0      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
+
 ### Mountain
 
 ![](http://i.imgur.com/xiUwUYu.png)
+
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Dry Temperate | 0.5         | 0.1      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Wolves, Llamas |
 
 ### Mystic Grove
 
 ![](http://i.imgur.com/5m3U2s9.png)
 
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Wet Temperate | 0.7         | 0.8      | ![](https://i.imgur.com/6AP9HWT.png) | Rabbits |
+
 ### Ominous Woods
 
 ![](http://i.imgur.com/RDd1eyK.png)
+
+| Climate Zones | Temperature | Humidity | Villages | Creatures |
+|---------------|-------------|----------|----------|-----------|
+| Cold Swamp    | 0.45        | 0.6      | ![](https://i.imgur.com/6AP9HWT.png) | N/A |
 
 ### Orchard
 
