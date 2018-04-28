@@ -166,7 +166,7 @@ The Flower Field is a lush, vibrant biome with tons of flowers covering the grou
 |---------------|-------------|----------|----------|-----------|
 | Cool Temperate, Wet Temperate | 0.6         | 0.7      | ![](https://i.imgur.com/V85isgn.png) | Sheep, Pigs, Chickens, Cows, Horses, Donkeys |
 
-The Grassland is a sparse, grassy biome with rolling hills, and lots of sugar cane.  The biome is reminiscent of the vanilla Swamp biome pre-Minecraft 1.8.
+The Grassland is a sparse, grassy biome with rolling hills, and lots of sugar cane.  The biome is reminiscent of the vanilla Swamp biome pre-Minecraft Beta 1.8.
 
 ### Grove
 
