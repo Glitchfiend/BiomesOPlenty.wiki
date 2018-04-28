@@ -4,8 +4,7 @@
 
 | Climate Zones | Temperature | Humidity | Villages? | Creatures |
 |---------------|-------------|----------|-----------|-----------|
-| Ice Cap       | -0.25       | 0.3      | ![](https://i.imgur.com/6AP9HWT.png)         | Llamas |
-| Tundra        |             |          |           |           |
+| Ice Cap, Tundra | -0.25       | 0.3      | ![](https://i.imgur.com/6AP9HWT.png)         | Llamas |
 
 ### Bamboo Forest
 
@@ -29,7 +28,7 @@
 
 | Climate Zones | Temperature | Humidity | Villages? | Creatures |
 |---------------|-------------|----------|-----------|-----------|
-| Savanna       | 1.5         | 0.1      | ![](https://i.imgur.com/V85isgn.png)         | Sheep, Pigs, Chickens, Cows, Rabbits |
+| Savanna       | 1.5         | 0.1      | ![](https://i.imgur.com/V85isgn.png) | Sheep, Pigs, Chickens, Cows, Rabbits |
 
 ### Chaparral
 
@@ -81,7 +80,7 @@
 
 | Climate Zones | Temperature | Humidity | Villages? | Creatures |
 |---------------|-------------|----------|-----------|-----------|
-| Cool Temperate| 0.55        | 0.9      | ![](https://i.imgur.com/V85isgn.png)         | Sheep, Pigs, Chickens, Cows |
+| Cool Temperate| 0.55        | 0.9      | ![](https://i.imgur.com/V85isgn.png) | Sheep, Pigs, Chickens, Cows |
 
 ### Highland
 
@@ -121,8 +120,7 @@
 
 | Climate Zones | Temperature | Humidity | Villages? | Creatures |
 |---------------|-------------|----------|-----------|-----------|
-| Cool Temperate| 0.4         | 0.7      | ![](https://i.imgur.com/V85isgn.png)         | Sheep, Pigs, Chickens, Cows, Rabbits |
-| Boreal        |             |          |           |           |
+| Cool Temperate, Boreal | 0.4         | 0.7      | ![](https://i.imgur.com/V85isgn.png) | Sheep, Pigs, Chickens, Cows, Rabbits |
 
 ### Moor
 
