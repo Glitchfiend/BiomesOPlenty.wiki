@@ -8,9 +8,9 @@
 ## Getting Started
 Please note that configuring biomes intended for advanced users who are experienced with Forge, understand the JSON syntax and are able to recognise the context surrounding certain options (i.e. when certain options can and cannot be used). This may seem like a given, but there will be some who wish to simply change a certain setting without recognising the logic behind what they need to do, and consequently complain when their setup doesn't work. 
 
-Default files with preset configurations can be found in `/config/biomesoplenty/biomes/defaults/`.  These will list all generator options for those biomes, and give you a starting point on how biome configurations are formatted.  HOWEVER, you are not supposed to edit the default files.
+Default files with preset configurations can be found in `/config/biomesoplenty/biomes/defaults/`.  These will list all generator options for those biomes, and give you a starting point on how biome configurations are formatted.  **HOWEVER, you are not intended to edit the default files.**
 
-Instead, what you want to do is copy the default file into `/config/biomesoplenty/biomes/`, and remove ALL values that you do not intend to change.  If you leave any default values in the config file, you will be given an error when trying to load the game.
+Instead, what you want to do is copy the default file into `/config/biomesoplenty/biomes/`, and **remove ALL values that you do not intend to change**.  If you leave any default values in the config file, you will be given an error when trying to load the game.
 
 Additional errors will be displayed within the log on startup should the mod have any difficulties loading a given config file. This is mentioned to provide reassurance that you won't have to pray that any of your changes work if you've made a minor mistake. Instead, GSON (the tool which is responsible for reading the config files) will usually provide information on what it believes the error is. 
 
