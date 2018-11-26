@@ -272,7 +272,7 @@ Emeralds can also be found underground in the Mountain.
 
 ### Mystic Grove
 
-![](http://i.imgur.com/5m3U2s9.png)
+![](https://i.imgur.com/tTQdZ64.png)
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
@@ -280,7 +280,7 @@ Emeralds can also be found underground in the Mountain.
 
 ### Ominous Woods
 
-![](https://i.imgur.com/wBMqGwg.png)
+![](https://i.imgur.com/QKNMh0A.png)
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
