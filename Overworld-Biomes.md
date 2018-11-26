@@ -280,7 +280,7 @@ Emeralds can also be found underground in the Mountain.
 
 ### Ominous Woods
 
-![](http://i.imgur.com/RDd1eyK.png)
+![](https://i.imgur.com/wBMqGwg.png)
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
@@ -338,7 +338,7 @@ Emeralds can also be found underground in the Overgrown Cliffs.
 
 ### Redwood Forest
 
-![](http://i.imgur.com/PPshndX.png)
+![](https://i.imgur.com/KnFDtQf.png)
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
