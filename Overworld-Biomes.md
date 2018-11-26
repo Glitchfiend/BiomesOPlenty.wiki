@@ -338,7 +338,7 @@ Emeralds can also be found underground in the Overgrown Cliffs.
 
 ### Redwood Forest
 
-![](https://i.imgur.com/KnFDtQf.png)
+![](https://i.imgur.com/MXKRJBw.png)
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
