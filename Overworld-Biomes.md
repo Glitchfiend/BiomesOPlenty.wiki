@@ -296,7 +296,7 @@ Emeralds can also be found underground in the Mountain.
 
 ### Outback
 
-![](http://i.imgur.com/B92zfiT.png)
+![](https://i.imgur.com/63elgu4.png)
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
@@ -450,7 +450,7 @@ Emeralds can also be found underground in the Overgrown Cliffs.
 
 ### Xeric Shrubland
 
-![](https://i.imgur.com/8DE39Cx.png)
+![](https://i.imgur.com/01w19I7.png)
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
@@ -476,7 +476,7 @@ Emeralds can also be found underground in the Overgrown Cliffs.
 
 ### Oasis
 
-![](http://i.imgur.com/ier1fXc.png)
+![](https://i.imgur.com/EEGWy06.png)
 
 | Parent Biome | Temperature | Humidity | Creatures |
 |--------------|-------------|----------|-----------|
