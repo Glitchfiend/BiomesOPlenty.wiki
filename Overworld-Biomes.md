@@ -418,11 +418,11 @@ Emeralds can also be found underground in the Overgrown Cliffs.
 
 ### Tundra
 
-![](http://i.imgur.com/RR89aoZ.png)
+![](https://i.imgur.com/ifYXWfU.png)
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
-| Tundra        | 0.25        | 0.5      | ![](https://i.imgur.com/6AP9HWT.png) | Rabbits |
+| Tundra        | 0.2         | 0.5      | ![](https://i.imgur.com/6AP9HWT.png) | Rabbits |
 
 ### Wasteland
 
@@ -481,6 +481,14 @@ Emeralds can also be found underground in the Overgrown Cliffs.
 | Parent Biome | Temperature | Humidity | Creatures |
 |--------------|-------------|----------|-----------|
 | Desert       | 2.0         | 0.5      | Sheep, Pigs, Chickens, Cows, Rabbits |
+
+### Snowy Tundra
+
+![](https://i.imgur.com/Aylqi94.png)
+
+| Parent Biome | Temperature | Humidity | Creatures |
+|--------------|-------------|----------|-----------|
+| Tundra       | 0.0         | 0.5      | Rabbits   |
 
 ***
 
