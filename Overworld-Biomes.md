@@ -214,7 +214,7 @@ The Highland is a temperate mountain biome, with lots of high grass.  Emeralds c
 
 ### Lush Swamp
 
-![](http://i.imgur.com/epGBJ6d.png)
+![](https://i.imgur.com/GVr3Hzg.png)
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
@@ -288,7 +288,7 @@ Emeralds can also be found underground in the Mountain.
 
 ### Orchard
 
-![](http://i.imgur.com/sEz59oQ.png)
+![](https://i.imgur.com/gpR1oof.png)
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
@@ -394,7 +394,7 @@ Emeralds can also be found underground in the Overgrown Cliffs.
 
 ### Steppe
 
-![](http://i.imgur.com/CELpUYM.png)
+![](https://i.imgur.com/reIliCT.png)
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
