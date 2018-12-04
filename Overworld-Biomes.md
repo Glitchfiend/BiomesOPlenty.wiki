@@ -330,7 +330,7 @@ Emeralds can also be found underground in the Overgrown Cliffs.
 
 ### Rainforest
 
-![](http://i.imgur.com/hYVcZbU.png)
+![](https://i.imgur.com/sV3waZ9.png)
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
@@ -476,7 +476,7 @@ Emeralds can also be found underground in the Overgrown Cliffs.
 
 ### Oasis
 
-![](https://i.imgur.com/EEGWy06.png)
+![](https://i.imgur.com/vg1k0L1.png)
 
 | Parent Biome | Temperature | Humidity | Creatures |
 |--------------|-------------|----------|-----------|
@@ -510,7 +510,7 @@ Emeralds can also be found underground in the Overgrown Cliffs.
 
 ### Tropical Island
 
-![](http://i.imgur.com/Q5TYRKu.jpg)
+![](https://i.imgur.com/NTMKCZU.png)
 
 | Parent Biome | Temperature | Humidity | Creatures |
 |--------------|-------------|----------|-----------|
