@@ -124,7 +124,7 @@ The Dead Forest is a cold, dreary biome with lots of dead trees, and some spruce
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
-| Cold Swamp    | 0.55        | 0.9      | ![](https://i.imgur.com/6AP9HWT.png) | N/A |
+| Cold Swamp    | 0.6         | 0.9      | ![](https://i.imgur.com/6AP9HWT.png) | N/A |
 
 The Dead Swamp is a mucky, gloomy biome with sparse, dead trees.  The color of the grass and water is reminiscent of the vanilla Swampland biome pre-Minecraft 1.7.2.
 
@@ -174,7 +174,7 @@ The Grassland is a sparse, grassy biome with rolling hills, and lots of sugar ca
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
-| Cool Temperate| 0.55        | 0.9      | ![](https://i.imgur.com/V85isgn.png) | Sheep, Pigs, Chickens, Cows |
+| Cool Temperate| 0.6         | 0.9      | ![](https://i.imgur.com/V85isgn.png) | Sheep, Pigs, Chickens, Cows |
 
 The Grove is a forest biome with thin poplar trees, and lots of flowers.
 
@@ -184,7 +184,7 @@ The Grove is a forest biome with thin poplar trees, and lots of flowers.
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
-| Cool Temperate| 0.55        | 0.8      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
+| Cool Temperate| 0.6         | 0.8      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
 
 The Highland is a temperate mountain biome, with lots of high grass.  Emeralds can also be found underground in the Highland.
 
@@ -258,7 +258,7 @@ The Highland is a temperate mountain biome, with lots of high grass.  Emeralds c
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
-| Cold Swamp    | 0.55        | 1.0      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
+| Cold Swamp    | 0.6         | 1.0      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
 
 ### Mountain
 
@@ -284,7 +284,7 @@ Emeralds can also be found underground in the Mountain.
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
-| Cold Swamp    | 0.45        | 0.6      | ![](https://i.imgur.com/6AP9HWT.png) | N/A |
+| Cold Swamp    | 0.6         | 0.6      | ![](https://i.imgur.com/6AP9HWT.png) | N/A |
 
 ### Orchard
 
@@ -326,7 +326,7 @@ Emeralds can also be found underground in the Overgrown Cliffs.
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
-| Cold Swamp    | 0.55        | 0.9      | ![](https://i.imgur.com/6AP9HWT.png) | N/A |
+| Cold Swamp    | 0.6         | 0.9      | ![](https://i.imgur.com/6AP9HWT.png) | N/A |
 
 ### Rainforest
 
