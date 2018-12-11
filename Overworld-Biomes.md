@@ -30,13 +30,13 @@ The Bayou is a hot swamp with willow trees that stick out of the murky water.  L
 
 ### Bog
 
-![](http://i.imgur.com/JYSWOyf.png)
+![](https://i.imgur.com/0k56kni.png)
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
 | Cold Swamp    | 0.5         | 0.9      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
 
-The Bog is a more forested swamp biome, with lots of thin trees, bushes, and other plants.  Water pools frequently dot the surface of the Bog.
+The Bog is a swampy biome with tons of mushrooms, including large brown mushrooms.  Lots of bushes and other small wooded plants dot the surface of it.
 
 ### Boreal Forest
 
@@ -140,13 +140,13 @@ The Eucalyptus Forest is a warm, tropical biome with tall rainbow eucalyptus tre
 
 ### Fen
 
-![](http://i.imgur.com/F7Mdw26.png)
+![](https://i.imgur.com/o3Ax5fv.png)
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
 | Cold Swamp    | 0.4         | 0.4      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
 
-The Fen is a forested swamp biome with dark oak trees, and lots of plants.
+The Fen is a forested swamp biome with dark oak trees and small birch shrubs, and tons of reeds bordering the banks in the water.
 
 ### Flower Field
 
@@ -238,7 +238,7 @@ The Highland is a temperate mountain biome, with lots of high grass.  Emeralds c
 
 ### Marsh
 
-![](http://i.imgur.com/cE9rh9G.png)
+![](https://i.imgur.com/whXZ0vd.png)
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
