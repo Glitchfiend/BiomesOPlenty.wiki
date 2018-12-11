@@ -40,13 +40,13 @@ The Bog is a swampy biome with tons of mushrooms, including large brown mushroom
 
 ### Boreal Forest
 
-![](http://i.imgur.com/Rs4LQNP.png)
+![](https://i.imgur.com/GLdIkEN.png)
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
 | Boreal        | 0.3         | 0.6      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows, Wolves, Rabbits |
 
-The Boreal Forest is a dense, hilly forest biome, with oak, birch, and spruce trees.
+The Boreal Forest is a dense, hilly forest biome, with oak, yellow birch, and spruce trees.
 
 ### Brushland
 
@@ -110,7 +110,7 @@ The Crag is a massive mountain biome with lots of stone and sparse grass.  Peaks
 
 ### Dead Forest
 
-![](http://i.imgur.com/mmTfUlj.png)
+![](https://i.imgur.com/fCQwi0S.png)
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
@@ -120,7 +120,7 @@ The Dead Forest is a cold, dreary biome with lots of dead trees, and some spruce
 
 ### Dead Swamp
 
-![](http://i.imgur.com/VsJPfB5.png)
+![](https://i.imgur.com/pkN0ZFQ.png)
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
@@ -140,13 +140,13 @@ The Eucalyptus Forest is a warm, tropical biome with tall rainbow eucalyptus tre
 
 ### Fen
 
-![](https://i.imgur.com/o3Ax5fv.png)
+![](https://i.imgur.com/EVfFAhP.png)
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
 | Cold Swamp    | 0.4         | 0.4      | ![](https://i.imgur.com/6AP9HWT.png) | Sheep, Pigs, Chickens, Cows |
 
-The Fen is a forested swamp biome with dark oak trees and small birch shrubs, and tons of reeds bordering the banks in the water.
+The Fen is a forested swamp biome with oak and dark oak trees, and small birch shrubs scattered across the grund, and tons of reeds bordering the banks in the water.
 
 ### Flower Field
 
@@ -280,7 +280,7 @@ Emeralds can also be found underground in the Mountain.
 
 ### Ominous Woods
 
-![](https://i.imgur.com/QKNMh0A.png)
+![](https://i.imgur.com/rJwIS0R.png)
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
@@ -322,7 +322,7 @@ Emeralds can also be found underground in the Overgrown Cliffs.
 
 ### Quagmire
 
-![](http://i.imgur.com/1spX2MU.png)
+![](https://i.imgur.com/zXZAU4l.png)
 
 | Climate Zones | Temperature | Humidity | Villages | Creatures |
 |---------------|-------------|----------|----------|-----------|
