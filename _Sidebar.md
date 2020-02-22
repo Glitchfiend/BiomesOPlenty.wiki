@@ -7,11 +7,3 @@
 **Features**
 
 ![](https://i.imgur.com/ufVBddt.png) [Biomes](https://github.com/Glitchfiend/BiomesOPlenty/wiki/Biomes)   
-
-**Blocks**
-
--
-
-**Items**
-
--
