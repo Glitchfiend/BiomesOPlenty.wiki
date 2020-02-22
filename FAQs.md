@@ -12,7 +12,7 @@ Here are some **frequently asked questions** to help you understand the mod bett
 # **Q:** Is this compatible with other biome mods?  
 **A:** Yes, biomes from other mods generate in our world type.
 
-# **Q:** Can you backport the newer versions of the mod?  
+# **Q:** Can you backport newer features to older versions?  
 **A:** No.
 
 # **Q:** Can you make a Fabric version?  
